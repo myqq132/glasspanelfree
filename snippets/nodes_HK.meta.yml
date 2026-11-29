@@ -1,21 +1,36 @@
 proxies:
+- name: '[B] 🇭🇰 香港 01'
+  password: c12f73f6-e8c7-11ed-9246-f23c9164ca5d
+  port: 443
+  server: 193d0c41-tm96o0-tnggms-6gn6.nw4.hyhuawei.com
+  skip-cert-verify: true
+  sni: 193d0c41-tm96o0-tnggms-6gn6.nw4.hyhuawei.com
+  tls: false
+  type: hysteria2
+- name: '[B] 🇭🇰 香港 02'
+  password: 11e29c39-b17f-48f9-ade5-0bf4525fff5a
+  port: 443
+  server: 209.9.200.168
+  skip-cert-verify: true
+  tls: false
+  type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[B] 🇭🇰 香港 01'
+  name: '[B] 🇭🇰 香港 03'
   network: ws
   port: '443'
-  server: 47.86.90.31
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  server: configuring-machine-notices-communicate.trycloudflare.com
+  servername: configuring-machine-notices-communicate.trycloudflare.com
   tls: true
   type: vmess
-  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
   ws-opts:
     headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
-    path: /ws-vmess
+      Host: configuring-machine-notices-communicate.trycloudflare.com
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
 - client-fingerprint: chrome
   flow: ''
-  name: '[C] 🇭🇰 香港 02'
+  name: '[C] 🇭🇰 香港 04'
   network: ws
   port: 1891
   server: 216.236.51.44
@@ -29,7 +44,7 @@ proxies:
     path: '%2F'
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[C] 🇭🇰 香港 03'
+  name: '[C] 🇭🇰 香港 05'
   network: tcp
   port: 28418
   reality-opts:
@@ -41,8 +56,14 @@ proxies:
   type: vless
   uuid: e6552569-97ce-430c-a324-53ad1c546e05
 - cipher: chacha20-ietf-poly1305
-  name: '[D] 🇭🇰 香港 04'
+  name: '[D] 🇭🇰 香港 06'
   password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
   port: 28014
   server: waic.pro.main.sys-metric-report.com
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: '[D] 🇭🇰 香港 07'
+  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
+  port: 28014
+  server: 143.20.71.68
   type: ss
