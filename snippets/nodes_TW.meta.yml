@@ -1,20 +1,27 @@
 proxies:
-- client-fingerprint: ios
-  flow: xtls-rprx-vision
-  name: '[D] 🇨🇳 台湾 01'
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇨🇳 台湾 01'
   network: tcp
-  port: 19482
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: '!!str fa514b83'
-  server: free.fugui.lol
-  servername: swdist.apple.com
+  port: '21036'
+  server: dog-tw.kunlun01dns.com
+  servername: ''
   tls: false
-  type: vless
-  uuid: a76b07ff-6fde-48d3-9c00-17a17ec3850d
+  type: vmess
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇨🇳 台湾 02'
+  network: tcp
+  port: '21037'
+  server: dog-tw.kunlun01dns.com
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
 - client-fingerprint: ios
   flow: xtls-rprx-vision
-  name: '[D] 🇨🇳 台湾 02'
+  name: '[D] 🇨🇳 台湾 03'
   network: tcp
   port: 62015
   reality-opts:
