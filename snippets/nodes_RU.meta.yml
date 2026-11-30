@@ -1,17 +1,7 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇷🇺 俄罗斯 01'
-  network: tcp
-  port: '2080'
-  server: Ir.wbzo.ir
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '[D] 🇷🇺 俄罗斯 02'
+  name: '[D] 🇷🇺 俄罗斯 01'
   network: tcp
   port: 443
   reality-opts:
@@ -24,7 +14,7 @@ proxies:
   uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[D] 🇷🇺 俄罗斯 03'
+  name: '[D] 🇷🇺 俄罗斯 02'
   port: 8443
   server: 196.240.125.12
   servername: api-v2-6b09ce88.vmagnum.win
@@ -35,7 +25,7 @@ proxies:
   - h2
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '[D] 🇷🇺 俄罗斯 04'
+  name: '[D] 🇷🇺 俄罗斯 03'
   port: 8443
   server: 196.240.125.245
   servername: api-v1-6b09ce88.vmagnum.win
@@ -46,7 +36,7 @@ proxies:
   - h2
   - http/1.1
   client-fingerprint: firefox
-  name: '[D] 🇷🇺 俄罗斯 05'
+  name: '[D] 🇷🇺 俄罗斯 04'
   port: 443
   server: 176.114.83.142
   servername: ybihyeyqnhgremzvnh.fcloudservices.site

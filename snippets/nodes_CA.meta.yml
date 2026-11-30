@@ -1,12 +1,14 @@
 proxies:
-- name: '[B] 🇨🇦 加拿大 01'
-  password: 68eb9113-416b-4ac9-8b10-4de023aec876
-  port: 443
-  server: 129.101.107.158
-  skip-cert-verify: true
-  sni: hysteria-gjrao4f1.concept7.ru
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇨🇦 加拿大 01'
+  network: raw
+  port: '18000'
+  server: 23.162.200.198
+  servername: ''
   tls: false
-  type: hysteria2
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
   name: '[D] 🇨🇦 加拿大 02'

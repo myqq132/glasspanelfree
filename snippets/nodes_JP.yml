@@ -1,7 +1,7 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: '[B] 🇯🇵 日本 01'
+  name: '[B] 🇯🇵 日本 02'
   network: tcp
   port: '21015'
   server: dog-jp.kunlun01dns.com
@@ -11,7 +11,7 @@ proxies:
   uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
 - alterId: 0
   cipher: auto
-  name: '[B] 🇯🇵 日本 02'
+  name: '[B] 🇯🇵 日本 03'
   network: tcp
   port: '21016'
   server: dog-jp.kunlun01dns.com
@@ -21,15 +21,11 @@ proxies:
   uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
 - alterId: 0
   cipher: auto
-  name: '[B] 🇯🇵 日本 03'
-  network: ws
-  port: '8880'
-  server: 161.33.20.255
+  name: '[B] 🇯🇵 日本 04'
+  network: tcp
+  port: '21014'
+  server: dog-jp.kunlun01dns.com
   servername: ''
   tls: false
   type: vmess
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  ws-opts:
-    headers:
-      Host: ''
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
