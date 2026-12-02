@@ -1,31 +1,14 @@
 proxies:
 - name: '[B] 🇩🇪 德国 01'
-  password: 58cdc3b0-6ea8-4995-9329-6b93919b6d7d
-  port: 8446
-  server: 5.59.206.76
-  sni: edge-ru8.dataload-cdn.ru
-  tls: false
-  type: hysteria2
-- name: '[B] 🇩🇪 德国 02'
-  password: 58cdc3b0-6ea8-4995-9329-6b93919b6d7d
-  port: 8446
-  server: edge-ru8.dataload-cdn.ru
-  sni: edge-ru8.dataload-cdn.ru
+  password: eac84acd-2fd2-4c61-8ed7-05c008f00d25
+  port: 8443
+  server: 150.251.142.35
+  sni: speedtestmark.com
   tls: false
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[B] 🇩🇪 德国 03'
-  network: httpupgrade
-  port: '80'
-  server: 91.107.169.224
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇩🇪 德国 04'
+  name: '[B] 🇩🇪 德国 02'
   network: tcp
   port: '1270'
   server: 193.108.119.87
@@ -35,7 +18,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇩🇪 德国 05'
+  name: '[B] 🇩🇪 德国 03'
   network: tcp
   port: '1270'
   server: 62.93.166.184
@@ -45,7 +28,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇩🇪 德国 06'
+  name: '[B] 🇩🇪 德国 04'
   network: tcp
   port: '1270'
   server: 138.199.55.230
@@ -53,21 +36,8 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[D] 🇩🇪 德国 09'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  server: edge.bookmai.com
-  servername: mother-earth.fyi
-  tls: false
-  type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[D] 🇩🇪 德国 10'
+- flow: xtls-rprx-vision
+  name: '[D] 🇩🇪 德国 07'
   network: tcp
   port: 443
   reality-opts:
@@ -78,3 +48,15 @@ proxies:
   tls: false
   type: vless
   uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[D] 🇩🇪 德国 08'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  server: edge.bookmai.com
+  servername: mother-earth.fyi
+  tls: false
+  type: vless
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
