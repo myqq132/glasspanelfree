@@ -1,11 +1,40 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇨🇳 台湾 01'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[C] 🇨🇳 台湾 01'
   network: tcp
-  port: '21035'
-  server: dog-tw.kunlun01dns.com
-  servername: ''
+  port: 443
+  reality-opts:
+    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
+    short-id: '!!str 664f6c2dcbea3b3d'
+  server: 104.192.82.14
+  servername: www.17173.com
   tls: false
-  type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  type: vless
+  uuid: 6c42fef6-9438-4d14-84f0-8937e30cd00c
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: '[D] 🇨🇳 台湾 02'
+  network: tcp
+  port: 54075
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: '!!str fa514b83'
+  server: free.fugui.lol
+  servername: swdist.apple.com
+  tls: false
+  type: vless
+  uuid: 1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: '[D] 🇨🇳 台湾 03'
+  network: tcp
+  port: 19482
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: '!!str fa514b83'
+  server: free.fugui.lol
+  servername: swdist.apple.com
+  tls: false
+  type: vless
+  uuid: 36edddde-95f7-4f30-966e-6c19c737ef55

@@ -1,18 +1,21 @@
 proxies:
-- name: '[B] 🇩🇪 德国 01'
-  password: eac84acd-2fd2-4c61-8ed7-05c008f00d25
-  port: 8443
-  server: 150.251.142.35
-  sni: speedtestmark.com
-  tls: false
-  type: hysteria2
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇩🇪 德国 01'
+  network: tcp
+  port: '1270'
+  server: 193.108.119.87
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[B] 🇩🇪 德国 02'
   network: tcp
   port: '1270'
-  server: 193.108.119.87
-  servername: xmfhlpy.com
+  server: 138.199.55.230
+  servername: ''
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -26,37 +29,28 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇩🇪 德国 04'
+- client-fingerprint: firefox
+  name: '[D] 🇩🇪 德国 06'
   network: tcp
-  port: '1270'
-  server: 138.199.55.230
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- flow: xtls-rprx-vision
+  port: 443
+  reality-opts:
+    public-key: h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do
+    short-id: '!!str e8ad90b7cad2ed75'
+  server: 21fe89t.de35.h1clayd.shop
+  servername: 21fe89t.de35.h1clayd.shop
+  tls: false
+  type: vless
+  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
   name: '[D] 🇩🇪 德国 07'
   network: tcp
   port: 443
   reality-opts:
-    public-key: 1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4
-    short-id: '!!str 4ff31b18d1bd8227'
-  server: 2.26.251.236
-  servername: mental-deprivation.ru
+    public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
+    short-id: '!!str 92aee92130b46fe2'
+  server: 153.56.231.163
+  servername: 6bf329t.nl22.h1clayd.shop
   tls: false
   type: vless
-  uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[D] 🇩🇪 德国 08'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  server: edge.bookmai.com
-  servername: mother-earth.fyi
-  tls: false
-  type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
