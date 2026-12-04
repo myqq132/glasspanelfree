@@ -64,34 +64,23 @@ proxies:
   sni: 185.156.44.99
   tls: false
   type: hysteria2
-- alterId: 0
-  cipher: auto
+- alpn:
+  - h3
   name: '[B] CH 09'
-  network: ws
-  port: '40708'
-  server: 170.239.86.176
-  servername: ''
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  port: 443
+  server: ch.alderfield.apruxdomain.xyz
+  skip-cert-verify: false
+  sni: ch.alderfield.apruxdomain.xyz
   tls: false
-  type: vmess
-  uuid: 53005ac8-eed1-4e32-8183-7152e099877a
-  ws-opts:
-    headers:
-      Host: ''
-    path: /arki?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM?ed=2048
-- alterId: 0
-  cipher: auto
-  name: '[B] CH 10'
-  network: ws
-  port: '40708'
-  server: 170.239.86.176
-  servername: ''
+  type: hysteria2
+- name: '[B] CH 10'
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  port: 443
+  server: ch.alderfield.apruxdomain.xyz
+  sni: ch.alderfield.apruxdomain.xyz
   tls: false
-  type: vmess
-  uuid: 53005ac8-eed1-4e32-8183-7152e099877a
-  ws-opts:
-    headers:
-      Host: ''
-    path: /arki
+  type: hysteria2
 - alterId: 0
   cipher: auto
   name: '[B] CH 11'
@@ -105,10 +94,38 @@ proxies:
   ws-opts:
     headers:
       Host: ''
-    path: /arki?ed=2048
+    path: /arki?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM?ed=2048
 - alterId: 0
   cipher: auto
   name: '[B] CH 12'
+  network: ws
+  port: '40708'
+  server: 170.239.86.176
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 53005ac8-eed1-4e32-8183-7152e099877a
+  ws-opts:
+    headers:
+      Host: ''
+    path: /arki
+- alterId: 0
+  cipher: auto
+  name: '[B] CH 13'
+  network: ws
+  port: '40708'
+  server: 170.239.86.176
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 53005ac8-eed1-4e32-8183-7152e099877a
+  ws-opts:
+    headers:
+      Host: ''
+    path: /arki?ed=2048
+- alterId: 0
+  cipher: auto
+  name: '[B] CH 14'
   network: tcp
   port: '1270'
   server: 186.190.215.4
