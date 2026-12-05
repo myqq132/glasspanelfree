@@ -2,7 +2,7 @@ proxies:
 - alterId: 0
   cipher: auto
   name: '[B] 🇨🇳 台湾 01'
-  network: tcp
+  network: raw
   port: '21037'
   server: dog-tw.kunlun01dns.com
   servername: ''
@@ -25,16 +25,23 @@ proxies:
   network: tcp
   port: 443
   reality-opts:
-    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
-    short-id: '!!str 664f6c2dcbea3b3d'
-  server: 104.192.82.14
-  servername: www.17173.com
+    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
+    short-id: '!!str 5524f861c3b5d537'
+  server: sky1.tw.fastline0927.com
+  servername: www.apple.com
   tls: false
   type: vless
-  uuid: 6c42fef6-9438-4d14-84f0-8937e30cd00c
+  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
+- name: '[C] 🇨🇳 台湾 04'
+  password: YlijfGmWucFyK7CWFSvhzNw9
+  port: 443
+  server: sky1.tw.fastline0927.com
+  sni: sky1.tw.fastline0927.com
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[D] 🇨🇳 台湾 04'
+  name: '[D] 🇨🇳 台湾 05'
   network: tcp
   port: 47396
   reality-opts:
@@ -47,7 +54,7 @@ proxies:
   uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[D] 🇨🇳 台湾 05'
+  name: '[D] 🇨🇳 台湾 06'
   network: tcp
   port: 51283
   reality-opts:
@@ -64,7 +71,7 @@ proxies:
     path: '%2F'
 - client-fingerprint: ios
   flow: xtls-rprx-vision
-  name: '[D] 🇨🇳 台湾 06'
+  name: '[D] 🇨🇳 台湾 07'
   network: tcp
   port: 19482
   reality-opts:
