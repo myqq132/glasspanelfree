@@ -71,24 +71,9 @@ proxies:
   sni: 185.156.44.99
   tls: false
   type: hysteria2
-- name: '[B] CH 10'
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: 443
-  server: 132.243.167.204
-  skip-cert-verify: true
-  sni: ch.alderfield.apruxdomain.xyz
-  tls: false
-  type: hysteria2
-- name: '[B] CH 11'
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: 443
-  server: ch.alderfield.apruxdomain.xyz
-  sni: ch.alderfield.apruxdomain.xyz
-  tls: false
-  type: hysteria2
 - alpn:
   - h3
-  name: '[B] CH 12'
+  name: '[B] CH 10'
   password: 96c05d38-f509-4968-8970-4a11918983ec
   port: 443
   server: ch.alderfield.apruxdomain.xyz
@@ -98,7 +83,7 @@ proxies:
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[B] CH 13'
+  name: '[B] CH 11'
   network: tcp
   port: '1270'
   server: 186.190.215.4
