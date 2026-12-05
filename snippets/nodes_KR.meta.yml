@@ -19,7 +19,7 @@ proxies:
   port: 50160
   server: 152.67.200.82
   skip-cert-verify: true
-  sni: 152.67.200.82
+  sni: css.rbxcdn.com
   tls: false
   type: hysteria2
 - name: '[B] 🇰🇷 韩国 04'
@@ -27,7 +27,7 @@ proxies:
   port: 50160
   server: 152.67.200.82
   skip-cert-verify: true
-  sni: css.rbxcdn.com
+  sni: www.bing.com
   tls: false
   type: hysteria2
 - name: '[B] 🇰🇷 韩国 05'
@@ -35,7 +35,7 @@ proxies:
   port: 50160
   server: 152.67.200.82
   skip-cert-verify: true
-  sni: www.bing.com
+  sni: t.me
   tls: false
   type: hysteria2
 - name: '[B] 🇰🇷 韩国 06'
@@ -43,23 +43,21 @@ proxies:
   port: 50160
   server: 152.67.200.82
   skip-cert-verify: true
-  sni: t.me
+  sni: www.bing.com
   tls: false
   type: hysteria2
 - name: '[B] 🇰🇷 韩国 07'
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  port: 50160
-  server: 152.67.200.82
-  skip-cert-verify: true
-  sni: vk.com
+  password: LYJ3SvPxkqdHy1HvgeJcPfFU
+  port: 443
+  server: 27.102.129.91
+  sni: kd1.kr.fastline0927.com
   tls: false
   type: hysteria2
 - name: '[B] 🇰🇷 韩国 08'
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  port: 50160
-  server: 152.67.200.82
-  skip-cert-verify: true
-  sni: www.bing.com
+  password: LYJ3SvPxkqdHy1HvgeJcPfFU
+  port: 443
+  server: kd1.kr.fastline0927.com
+  sni: kd1.kr.fastline0927.com
   tls: false
   type: hysteria2
 - name: '[B] 🇰🇷 韩国 09'
@@ -137,10 +135,3 @@ proxies:
   tls: false
   type: vless
   uuid: 3904fbb9-6981-4269-9ee3-a05ca187f964
-- name: '[C] 🇰🇷 韩国 18'
-  password: LYJ3SvPxkqdHy1HvgeJcPfFU
-  port: 443
-  server: kd1.kr.fastline0927.com
-  sni: kd1.kr.fastline0927.com
-  tls: false
-  type: hysteria2

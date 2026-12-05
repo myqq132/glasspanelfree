@@ -1,10 +1,9 @@
 proxies:
 - name: '[B] CH 01'
-  password: gf1:gfhysteria2024
-  port: 443
-  server: 185.156.44.99
-  skip-cert-verify: true
-  sni: css.rbxcdn.com
+  password: 2f0fccb6-4a86-4d9f-9e03-a2dfee6ed7f5
+  port: 8443
+  server: 89.105.219.106
+  sni: speedtestmark.com
   tls: false
   type: hysteria2
 - name: '[B] CH 02'
@@ -12,6 +11,7 @@ proxies:
   port: 443
   server: 185.156.44.99
   skip-cert-verify: true
+  sni: css.rbxcdn.com
   tls: false
   type: hysteria2
 - name: '[B] CH 03'
@@ -19,7 +19,6 @@ proxies:
   port: 443
   server: 185.156.44.99
   skip-cert-verify: true
-  sni: www.bing.com
   tls: false
   type: hysteria2
 - name: '[B] CH 04'
@@ -27,7 +26,7 @@ proxies:
   port: 443
   server: 185.156.44.99
   skip-cert-verify: true
-  sni: speedtest.tinkoff.ru
+  sni: www.bing.com
   tls: false
   type: hysteria2
 - name: '[B] CH 05'
@@ -35,10 +34,18 @@ proxies:
   port: 443
   server: 185.156.44.99
   skip-cert-verify: true
-  sni: whatsapp.com
+  sni: speedtest.tinkoff.ru
   tls: false
   type: hysteria2
 - name: '[B] CH 06'
+  password: gf1:gfhysteria2024
+  port: 443
+  server: 185.156.44.99
+  skip-cert-verify: true
+  sni: whatsapp.com
+  tls: false
+  type: hysteria2
+- name: '[B] CH 07'
   password: gf1:gfhysteria2024
   port: 443
   server: 185.156.44.99
@@ -48,7 +55,7 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '[B] CH 07'
+  name: '[B] CH 08'
   password: gf1:gfhysteria2024
   port: 443
   server: 185.156.44.99
@@ -56,7 +63,7 @@ proxies:
   sni: css.rbxcdn.com
   tls: false
   type: hysteria2
-- name: '[B] CH 08'
+- name: '[B] CH 09'
   password: gf1
   port: 443
   server: 185.156.44.99
@@ -64,7 +71,7 @@ proxies:
   sni: 185.156.44.99
   tls: false
   type: hysteria2
-- name: '[B] CH 09'
+- name: '[B] CH 10'
   password: 96c05d38-f509-4968-8970-4a11918983ec
   port: 443
   server: 132.243.167.204
@@ -72,7 +79,7 @@ proxies:
   sni: ch.alderfield.apruxdomain.xyz
   tls: false
   type: hysteria2
-- name: '[B] CH 10'
+- name: '[B] CH 11'
   password: 96c05d38-f509-4968-8970-4a11918983ec
   port: 443
   server: ch.alderfield.apruxdomain.xyz
@@ -81,7 +88,7 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '[B] CH 11'
+  name: '[B] CH 12'
   password: 96c05d38-f509-4968-8970-4a11918983ec
   port: 443
   server: ch.alderfield.apruxdomain.xyz
@@ -91,7 +98,7 @@ proxies:
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[B] CH 12'
+  name: '[B] CH 13'
   network: tcp
   port: '1270'
   server: 186.190.215.4
