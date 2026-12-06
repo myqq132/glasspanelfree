@@ -1,30 +1,34 @@
 proxies:
 - name: '[B] 🇭🇰 香港 01'
-  password: 2ec58858-976b-11ea-82ef-f23c9164ca5d
-  port: 443
-  server: 243ebfd7-tpneo0-tph9hh-tng5.hk3.hyhuawei.com
-  sni: 243ebfd7-tpneo0-tph9hh-tng5.hk3.hyhuawei.com
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  port: 50568
+  server: 45.196.221.231
+  skip-cert-verify: true
+  sni: iosapps.itunes.apple.com
   tls: false
   type: hysteria2
 - name: '[B] 🇭🇰 香港 02'
-  password: ba64cdc5-c79a-326d-8e63-6903be8183a1
-  port: 443
-  server: 794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  port: 51463
+  server: 45.196.221.231
+  skip-cert-verify: true
+  sni: iosapps.itunes.apple.com
   tls: false
   type: hysteria2
 - name: '[B] 🇭🇰 香港 03'
-  password: ba64cdc5-c79a-326d-8e63-6903be8183a1
-  port: 443
-  server: 794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  port: 52788
+  server: 45.196.221.231
   skip-cert-verify: true
-  sni: 794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com
+  sni: iosapps.itunes.apple.com
   tls: false
   type: hysteria2
 - name: '[B] 🇭🇰 香港 04'
-  password: e3fdbd22-8c17-11ee-ace4-f23c913c8d2b
-  port: 443
-  server: 63374f23-tpneo0-tphxte-1h5u7.hk3.hyhuawei.com
-  sni: 63374f23-tpneo0-tphxte-1h5u7.hk3.hyhuawei.com
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  port: 52891
+  server: 45.196.221.231
+  skip-cert-verify: true
+  sni: iosapps.itunes.apple.com
   tls: false
   type: hysteria2
 - alpn:
@@ -46,7 +50,17 @@ proxies:
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- name: '[B] 🇭🇰 香港 07'
+- alpn:
+  - h3
+  name: '[B] 🇭🇰 香港 07'
+  password: ePPsH1bMFD
+  port: 50541
+  server: 23.141.172.229
+  skip-cert-verify: true
+  sni: is1-ssl.mzstatic.com
+  tls: false
+  type: hysteria2
+- name: '[B] 🇭🇰 香港 08'
   password: ePPsH1bMFD
   port: 50541
   server: 23.141.172.229
@@ -54,23 +68,31 @@ proxies:
   sni: 23.141.172.229
   tls: false
   type: hysteria2
+- name: '[B] 🇭🇰 香港 09'
+  password: ePPsH1bMFD
+  port: 50541
+  server: 23.141.172.229
+  skip-cert-verify: true
+  sni: is1-ssl.mzstatic.com
+  tls: false
+  type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[B] 🇭🇰 香港 08'
+  name: '[B] 🇭🇰 香港 10'
   network: ws
-  port: '443'
-  server: mind-achieve-possession-resource.trycloudflare.com
-  servername: mind-achieve-possession-resource.trycloudflare.com
-  tls: true
+  port: '36703'
+  server: 47.244.120.197
+  servername: ''
+  tls: false
   type: vmess
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
   ws-opts:
     headers:
-      Host: mind-achieve-possession-resource.trycloudflare.com
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+      Host: google.com
+    path: /arki
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[C] 🇭🇰 香港 09'
+  name: '[C] 🇭🇰 香港 11'
   network: tcp
   port: 443
   reality-opts:
