@@ -44,14 +44,52 @@ proxies:
   ws-opts:
     headers:
       Host: db66aft.ch1.h1clayd.click
-- alpn:
-  - http/1.1
-  client-fingerprint: edge
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
   name: '[D] 🇩🇪 德国 08'
-  network: grpc
+  network: tcp
   port: 443
-  server: 45.145.56.45
-  servername: 45.145.56.78
-  tls: true
+  reality-opts:
+    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
+    short-id: '!!str 7a0120ca0e48b68d'
+  server: 212.17.225.65
+  servername: ger10.starmy.store
+  tls: false
   type: vless
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+- client-fingerprint: firefox
+  name: '[D] 🇩🇪 德国 09'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: e_DBXMJpVp1FfGFvggVtOIrwXmQQQ7s7Hitd5qAah1U
+    short-id: '!!str 2e09998233273745'
+  server: a7dc6bg.pl2.safetunn.shop
+  servername: a7dc6bg.pl2.safetunn.shop
+  tls: false
+  type: vless
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+- client-fingerprint: firefox
+  name: '[D] 🇩🇪 德国 10'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: PELR6pxfhmhxKDgNzqGSF8TmZvlPs4qTzy6kPHcfDxU
+    short-id: '!!str e28362d4f89cc20d'
+  server: e60764t.pl2.safetunn.shop
+  servername: e60764t.pl2.safetunn.shop
+  tls: false
+  type: vless
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+- client-fingerprint: firefox
+  name: '[D] 🇩🇪 德国 11'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: yNaYpFyMOz-IXCl_EeN5MNsjnfp7UD8Kln05HQbA90Q
+    short-id: '!!str 46ec3354b646c793'
+  server: 666c5ax.pl2.safetunn.shop
+  servername: 666c5ax.pl2.safetunn.shop
+  tls: false
+  type: vless
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
