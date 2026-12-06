@@ -18,9 +18,27 @@ proxies:
   sni: de.alderfield.apruxdomain.xyz
   tls: false
   type: hysteria2
+- alpn:
+  - h3
+  fingerprint: firefox
+  name: '[B] 🇫🇷 法国 03'
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  port: 443
+  server: de.alderfield.apruxdomain.xyz
+  sni: de.alderfield.apruxdomain.xyz
+  tls: false
+  type: hysteria2
+- fingerprint: firefox
+  name: '[B] 🇫🇷 法国 04'
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  port: 443
+  server: de.alderfield.apruxdomain.xyz
+  sni: de.alderfield.apruxdomain.xyz
+  tls: false
+  type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[B] 🇫🇷 法国 03'
+  name: '[B] 🇫🇷 法国 05'
   network: tcp
   port: '1270'
   server: 172.99.189.239
@@ -30,7 +48,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇫🇷 法国 04'
+  name: '[B] 🇫🇷 法国 06'
   network: tcp
   port: '1270'
   server: 23.162.152.127
@@ -40,7 +58,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇫🇷 法国 05'
+  name: '[B] 🇫🇷 法国 07'
   network: tcp
   port: '1270'
   server: 185.177.229.95
@@ -50,7 +68,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇫🇷 法国 06'
+  name: '[B] 🇫🇷 法国 08'
   network: tcp
   port: '1270'
   server: 193.108.117.61
