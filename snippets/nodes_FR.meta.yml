@@ -30,35 +30,9 @@ proxies:
   sni: 'off'
   tls: false
   type: hysteria2
-- name: '[B] 🇫🇷 法国 05'
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: vpn-fr-001.fastervpn.world
-  skip-cert-verify: true
-  tls: false
-  type: hysteria2
-- fingerprint: firefox
-  name: '[B] 🇫🇷 法国 06'
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: 443
-  server: 2.27.41.111
-  skip-cert-verify: true
-  sni: de.alderfield.apruxdomain.xyz
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  fingerprint: firefox
-  name: '[B] 🇫🇷 法国 07'
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: 443
-  server: 2.27.41.111
-  sni: de.alderfield.apruxdomain.xyz
-  tls: false
-  type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[B] 🇫🇷 法国 08'
+  name: '[B] 🇫🇷 法国 05'
   network: tcp
   port: '1270'
   server: 172.99.189.239
@@ -68,7 +42,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇫🇷 法国 09'
+  name: '[B] 🇫🇷 法国 06'
   network: tcp
   port: '1270'
   server: 23.162.152.127
@@ -78,7 +52,17 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇫🇷 法国 10'
+  name: '[B] 🇫🇷 法国 07'
+  network: tcp
+  port: '1270'
+  server: 46.105.222.157
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇫🇷 法国 08'
   network: tcp
   port: '1270'
   server: 185.177.229.95
@@ -88,7 +72,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇫🇷 法国 11'
+  name: '[B] 🇫🇷 法国 09'
   network: tcp
   port: '1270'
   server: 193.108.117.61
