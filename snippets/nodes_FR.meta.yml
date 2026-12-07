@@ -1,17 +1,19 @@
 proxies:
 - name: '[B] 🇫🇷 法国 01'
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  password: ed27e986-9002-4e0a-aa2a-4e278afa4ebc
   port: 443
-  server: 13.36.234.11
+  server: 84.32.54.215
   skip-cert-verify: true
+  sni: hy-us-102-154.w-mebel.pro
   tls: false
   type: hysteria2
-- name: '[B] 🇫🇷 法国 02'
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+- alpn:
+  - h3
+  name: '[B] 🇫🇷 法国 02'
+  password: ed27e986-9002-4e0a-aa2a-4e278afa4ebc
   port: 443
-  server: 13.36.234.11
-  skip-cert-verify: true
-  sni: vpn-fr-001.fastervpn.world
+  server: 84.32.54.215
+  sni: hy-us-102-154.w-mebel.pro
   tls: false
   type: hysteria2
 - name: '[B] 🇫🇷 法国 03'
@@ -19,7 +21,6 @@ proxies:
   port: 443
   server: 13.36.234.11
   skip-cert-verify: true
-  sni: 13.36.234.11
   tls: false
   type: hysteria2
 - name: '[B] 🇫🇷 法国 04'
@@ -27,12 +28,27 @@ proxies:
   port: 443
   server: 13.36.234.11
   skip-cert-verify: true
+  sni: vpn-fr-001.fastervpn.world
+  tls: false
+  type: hysteria2
+- name: '[B] 🇫🇷 法国 05'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 13.36.234.11
+  skip-cert-verify: true
   sni: 'off'
+  tls: false
+  type: hysteria2
+- name: '[B] 🇫🇷 法国 06'
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: vpn-fr-001.fastervpn.world
+  skip-cert-verify: true
   tls: false
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[B] 🇫🇷 法国 05'
+  name: '[B] 🇫🇷 法国 07'
   network: tcp
   port: '1270'
   server: 172.99.189.239
@@ -42,7 +58,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇫🇷 法国 06'
+  name: '[B] 🇫🇷 法国 08'
   network: tcp
   port: '1270'
   server: 23.162.152.127
@@ -52,17 +68,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇫🇷 法国 07'
-  network: tcp
-  port: '1270'
-  server: 46.105.222.157
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇫🇷 法国 08'
+  name: '[B] 🇫🇷 法国 09'
   network: tcp
   port: '1270'
   server: 185.177.229.95
@@ -72,7 +78,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇫🇷 法国 09'
+  name: '[B] 🇫🇷 法国 10'
   network: tcp
   port: '1270'
   server: 193.108.117.61
