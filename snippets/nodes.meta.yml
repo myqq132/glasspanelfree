@@ -1,101 +1,147 @@
 proxies:
+- fingerprint: firefox
+  name: '[B] 🇩🇪 德国 01'
+  password: a297506d-7144-40dd-95a8-8f36294ca7ba
+  port: 443
+  server: 48.102.143.105
+  sni: se-reserv.alderfield.apruxdomain.xyz
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  fingerprint: firefox
+  name: '[B] 🇩🇪 德国 02'
+  password: a297506d-7144-40dd-95a8-8f36294ca7ba
+  port: 443
+  server: 48.102.143.105
+  sni: se-reserv.alderfield.apruxdomain.xyz
+  tls: false
+  type: hysteria2
+- fingerprint: firefox
+  name: '[B] 🇩🇪 德国 03'
+  password: bf4a73fb-a07f-4e76-9d60-254347aebea1
+  port: 443
+  server: 48.102.143.105
+  sni: se-reserv.alderfield.apruxdomain.xyz
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  fingerprint: firefox
+  name: '[B] 🇩🇪 德国 04'
+  password: bf4a73fb-a07f-4e76-9d60-254347aebea1
+  port: 443
+  server: 48.102.143.105
+  sni: se-reserv.alderfield.apruxdomain.xyz
+  tls: false
+  type: hysteria2
 - alpn:
   - h3
   fingerprint: firefox
   name: '[B] 🌍 其它地区 01'
-  password: 93cd9d9c-5cb8-4377-8604-0c366d424282
+  password: a297506d-7144-40dd-95a8-8f36294ca7ba
   port: 443
-  server: 131.123.42.245
-  sni: bg.santexsaratov.com
-  tls: false
-  type: hysteria2
-- name: '[B] 🇨🇦 加拿大 01'
-  password: 8f25ca56-090e-4a74-b7cd-89222a0bdfb0
-  port: 443
-  server: 141.98.164.131
-  sni: media.embrofree.org
+  server: 2.26.96.162
+  sni: nl.alderfield.apruxdomain.xyz
   tls: false
   type: hysteria2
 - alpn:
   - h3
   fingerprint: firefox
-  name: '[B] EE 01'
-  password: ffd1e61f-f959-4507-89f0-4efd7568de8c
+  name: '[B] 🌍 其它地区 02'
+  password: bf4a73fb-a07f-4e76-9d60-254347aebea1
   port: 443
-  server: 94.183.170.100
-  sni: w2y31bt.codyone.ru
-  tls: false
-  type: hysteria2
-- name: '[B] 🇫🇷 法国 01'
-  password: 3354842e-8323-4ea1-88a9-e8c2e2c2427c
-  port: 30443
-  server: 83.243.86.222
-  sni: fr.vitalbest.site
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  name: '[B] 🇫🇷 法国 02'
-  password: 3354842e-8323-4ea1-88a9-e8c2e2c2427c
-  port: 30443
-  server: 83.243.86.222
-  sni: fr.vitalbest.site
-  tls: false
-  type: hysteria2
-- name: '[B] 🇫🇷 法国 03'
-  password: 3354842e-8323-4ea1-88a9-e8c2e2c2427c
-  port: 30443
-  server: 94.249.148.28
-  sni: de.vitalbest.site
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  name: '[B] 🇫🇷 法国 04'
-  password: 3354842e-8323-4ea1-88a9-e8c2e2c2427c
-  port: 30443
-  server: 94.249.148.28
-  sni: de.vitalbest.site
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  fingerprint: randomized
-  name: '[B] 🇩🇪 德国 01'
-  password: df8f4fdc-995f-4415-a005-b7e988e271c6
-  port: 443
-  server: 31.77.18.12
-  sni: mega-game-main.duckdns.org
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  fingerprint: randomized
-  name: '[B] CH 01'
-  password: df8f4fdc-995f-4415-a005-b7e988e271c6
-  port: 443
-  server: 179.255.191.126
-  sni: shw-conn.duckdns.org
-  tls: false
-  type: hysteria2
-- name: '[B] 🇺🇸 美国 01'
-  password: 7ce0ea0c-34d8-4e4b-b4ed-cac22487e158
-  port: 14443
-  server: 5.175.236.195
-  sni: top8hs.online
-  tls: false
-  type: hysteria2
-- name: '[B] 🇺🇸 美国 02'
-  password: 7ce0ea0c-34d8-4e4b-b4ed-cac22487e158
-  port: 14443
-  server: nl.angelinavpn.com
-  skip-cert-verify: true
-  sni: top8hs.online
+  server: 2.26.96.162
+  sni: nl.alderfield.apruxdomain.xyz
   tls: false
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[B] 🇨🇦 加拿大 02'
+  name: '[B] 🌍 其它地区 03'
+  network: ws
+  port: '443'
+  server: 104.21.7.133
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws?ed=2048
+- alterId: 0
+  cipher: auto
+  name: '[B] 🌍 其它地区 04'
+  network: ws
+  port: '443'
+  server: 172.64.229.21
+  servername: vmess.lbw666.dpdns.org
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+- alterId: 0
+  cipher: auto
+  name: '[B] 🌍 其它地区 05'
+  network: ws
+  port: '443'
+  server: 192.9.250.241
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    headers:
+      Host: avgobeat.org
+    path: /linkvws
+- alterId: 0
+  cipher: auto
+  name: '[B] 🌍 其它地区 06'
+  network: ws
+  port: '443'
+  server: 192.9.250.241
+  servername: avgobeat.org
+  tls: true
+  type: vmess
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    headers:
+      Host: ''
+    path: /linkvws
+- alterId: 0
+  cipher: auto
+  name: '[B] 🌍 其它地区 07'
+  network: ws
+  port: '443'
+  server: avgobeat.org
+  servername: avgobeat.org
+  tls: true
+  type: vmess
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    headers:
+      Host: ''
+    path: /linkvws
+- alterId: 0
+  cipher: auto
+  name: '[B] 🌍 其它地区 08'
+  network: ws
+  port: '443'
+  server: avgobeat.org
+  servername: avgobeat.org
+  tls: true
+  type: vmess
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    headers:
+      Host: avgobeat.org
+    path: /linkvws
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇨🇦 加拿大 01'
   network: ws
   port: '443'
   server: 158.51.123.34
@@ -109,7 +155,35 @@ proxies:
     path: /linkvws
 - alterId: 0
   cipher: auto
-  name: '[B] 🇫🇷 法国 05'
+  name: '[B] 🇫🇷 法国 01'
+  network: ws
+  port: '443'
+  server: 216.106.187.137
+  servername: avgobeat.org
+  tls: true
+  type: vmess
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    headers:
+      Host: avgobeat.org
+    path: /linkvws
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇫🇷 法国 02'
+  network: ws
+  port: '7777'
+  server: 62.60.217.179
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 27848739-7e62-4138-9fd3-938a63964b6b
+  ws-opts:
+    headers:
+      Host: ''
+    path: /Q61sS17DDeoyPIpT8hezRjnHxXeQobbfiuuolOY
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇫🇷 法国 03'
   network: ws
   port: '443'
   server: 216.106.187.137
@@ -123,18 +197,74 @@ proxies:
     path: /linkvws
 - alterId: 0
   cipher: auto
-  name: '[B] 🇫🇷 法国 06'
+  name: '[B] 🇭🇰 香港 01'
   network: ws
   port: '443'
-  server: 216.106.187.137
-  servername: avgobeat.org
+  server: 47.86.90.31
+  servername: bYWXdhIRqKJj8XAZ.v.3dns.vip
   tls: true
   type: vmess
-  uuid: ee716238-0808-4db5-a6be-145dab475114
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
   ws-opts:
     headers:
-      Host: avgobeat.org
-    path: /linkvws
+      Host: bYWXdhIRqKJj8XAZ.v.3dns.vip
+    path: /ws-vmess
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇭🇰 香港 02'
+  network: ws
+  port: '443'
+  server: 47.86.90.31
+  servername: bYWXdhIRqKJj8XAZ.v.3dns.vip
+  tls: true
+  type: vmess
+  uuid: 88888888-8888-8888-8888-888888888888
+  ws-opts:
+    headers:
+      Host: bYWXdhIRqKJj8XAZ.v.3dns.vip
+    path: /ws-vmess
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇭🇰 香港 03'
+  network: ws
+  port: '443'
+  server: 47.86.90.31
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  tls: true
+  type: vmess
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  ws-opts:
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+    path: /ws-vmess
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇭🇰 香港 04'
+  network: ws
+  port: '443'
+  server: bywxdhirqkjj8xaz.v.3dns.vip
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  tls: true
+  type: vmess
+  uuid: 88888888-8888-8888-8888-888888888888
+  ws-opts:
+    headers:
+      Host: ''
+    path: /ws-vmess
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇭🇰 香港 05'
+  network: ws
+  port: '443'
+  server: 47.86.90.31
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  tls: true
+  type: vmess
+  uuid: 88888888-8888-8888-8888-888888888888
+  ws-opts:
+    headers:
+      Host: ''
+    path: /ws-vmess
 - alterId: 0
   cipher: auto
   name: '[B] 🇸🇬 新加坡 01'
@@ -150,20 +280,6 @@ proxies:
   name: '[B] 🇸🇬 新加坡 02'
   network: ws
   port: '8443'
-  server: news.zoom.us
-  servername: matrix.phonicsindia.mobi
-  tls: true
-  type: vmess
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  ws-opts:
-    headers:
-      Host: ''
-    path: ''
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇸🇬 新加坡 03'
-  network: ws
-  port: '8443'
   server: 141.193.213.20
   servername: ''
   tls: true
@@ -175,7 +291,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 04'
+  name: '[B] 🇸🇬 新加坡 03'
   network: ws
   port: '8443'
   server: 141.193.213.21
@@ -189,7 +305,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 05'
+  name: '[B] 🇸🇬 新加坡 04'
   network: ws
   port: '8443'
   server: 141.193.213.21
@@ -203,7 +319,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 06'
+  name: '[B] 🇸🇬 新加坡 05'
   network: ws
   port: '8443'
   server: news.zoom.us
@@ -214,6 +330,20 @@ proxies:
   ws-opts:
     headers:
       Host: ''
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇸🇬 新加坡 06'
+  network: ws
+  port: '8443'
+  server: news.zoom.us
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  ws-opts:
+    headers:
+      Host: matrix.phonicsindia.mobi
     path: /
 - alterId: 0
   cipher: auto
@@ -277,20 +407,32 @@ proxies:
   network: ws
   port: '8443'
   server: news.zoom.us
-  servername: ''
+  servername: matrix.phonicsindia.mobi
   tls: true
   type: vmess
   uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
   ws-opts:
     headers:
-      Host: matrix.phonicsindia.mobi
-    path: /
+      Host: ''
+    path: ''
 - alterId: 0
   cipher: auto
-  name: '[B] 🇺🇸 美国 03'
+  grpc-opts:
+    grpc-service-name: ''
+  name: '[B] 🇰🇷 韩国 01'
+  network: grpc
+  port: '12235'
+  server: 108.165.140.241
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇺🇸 美国 01'
   network: ws
   port: '443'
-  server: 104.21.7.133
+  server: 104.26.0.1
   servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
@@ -298,13 +440,13 @@ proxies:
   ws-opts:
     headers:
       Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
+    path: /ws
 - alterId: 0
   cipher: auto
-  name: '[B] 🇺🇸 美国 04'
+  name: '[B] 🇺🇸 美国 02'
   network: ws
   port: '443'
-  server: 104.17.136.198
+  server: 172.66.203.67
   servername: ''
   tls: true
   type: vmess
@@ -312,13 +454,41 @@ proxies:
   ws-opts:
     headers:
       Host: vmess.lbw666.dpdns.org
+    path: /ws
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇺🇸 美国 03'
+  network: ws
+  port: '443'
+  server: cf.877771.xyz
+  servername: vmess.lbw666.dpdns.org
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: ''
     path: /ws?ed=2048
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇺🇸 美国 04'
+  network: ws
+  port: '443'
+  server: cf.090227.xyz
+  servername: vmess.lbw666.dpdns.org
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
 - alterId: 0
   cipher: auto
   name: '[B] 🇺🇸 美国 05'
   network: ws
   port: '443'
-  server: 172.64.229.21
+  server: 104.21.7.133
   servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
@@ -332,21 +502,21 @@ proxies:
   name: '[B] 🇺🇸 美国 06'
   network: ws
   port: '443'
-  server: 172.66.203.67
-  servername: ''
+  server: 172.66.0.1
+  servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
       Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
+    path: /ws
 - alterId: 0
   cipher: auto
   name: '[B] 🇺🇸 美国 07'
   network: ws
   port: '443'
-  server: cf.0sm.com
+  server: 104.27.0.1
   servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
@@ -354,13 +524,13 @@ proxies:
   ws-opts:
     headers:
       Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
+    path: /ws
 - alterId: 0
   cipher: auto
   name: '[B] 🇺🇸 美国 08'
   network: ws
   port: '443'
-  server: 104.17.0.1
+  server: cf.877771.xyz
   servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
@@ -368,584 +538,52 @@ proxies:
   ws-opts:
     headers:
       Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
+    path: /ws
 - alterId: 0
   cipher: auto
   name: '[B] 🇺🇸 美国 09'
   network: ws
   port: '443'
-  server: 104.16.0.1
-  servername: vmess.lbw666.dpdns.org
+  server: 169.197.141.159
+  servername: avgobeat.org
   tls: true
   type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  uuid: ee716238-0808-4db5-a6be-145dab475114
   ws-opts:
     headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
+      Host: ''
+    path: /linkvws
 - alterId: 0
   cipher: auto
   name: '[B] 🇺🇸 美国 10'
   network: ws
   port: '443'
-  server: 172.67.152.183
-  servername: ''
+  server: 169.197.141.159
+  servername: avgobeat.org
   tls: true
   type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  uuid: ee716238-0808-4db5-a6be-145dab475114
   ws-opts:
     headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
+      Host: avgobeat.org
+    path: /linkvws
 - alterId: 0
   cipher: auto
   name: '[B] 🇺🇸 美国 11'
   network: ws
   port: '443'
-  server: 172.64.229.21
-  servername: vmess.lbw666.dpdns.org
+  server: 204.28.128.85
+  servername: avgobeat.org
   tls: true
   type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  uuid: ee716238-0808-4db5-a6be-145dab475114
   ws-opts:
     headers:
-      Host: ''
-    path: /ws?ed=2048
+      Host: avgobeat.org
+    path: /linkvws
 - alterId: 0
   cipher: auto
   name: '[B] 🇺🇸 美国 12'
-  network: ws
-  port: '443'
-  server: 172.64.229.21
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 13'
-  network: ws
-  port: '443'
-  server: 172.66.203.67
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 14'
-  network: ws
-  port: '443'
-  server: 104.17.136.198
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 15'
-  network: ws
-  port: '443'
-  server: 104.24.0.1
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: ''
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 16'
-  network: ws
-  port: '443'
-  server: 104.26.0.1
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: ''
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 17'
-  network: ws
-  port: '443'
-  server: 104.26.0.1
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 18'
-  network: ws
-  port: '443'
-  server: 104.27.0.1
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 19'
-  network: ws
-  port: '443'
-  server: 104.21.7.133
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: ''
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 20'
-  network: ws
-  port: '443'
-  server: 104.21.7.133
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 21'
-  network: ws
-  port: '443'
-  server: 172.64.229.21
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 22'
-  network: ws
-  port: '443'
-  server: 172.66.0.1
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 23'
-  network: ws
-  port: '443'
-  server: 172.67.152.183
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: ''
-    path: /ws?ed=2048
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 24'
-  network: ws
-  port: '443'
-  server: 172.67.152.183
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 25'
-  network: ws
-  port: '443'
-  server: 188.114.96.3
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: ''
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 26'
-  network: ws
-  port: '443'
-  server: 188.114.99.137
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: ''
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 27'
-  network: ws
-  port: '443'
-  server: 188.114.99.137
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 28'
-  network: ws
-  port: '443'
-  server: cf.0sm.com
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: ''
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 29'
-  network: ws
-  port: '443'
-  server: cf.877771.xyz
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: ''
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 30'
-  network: ws
-  port: '443'
-  server: 104.27.0.1
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: ''
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 31'
-  network: ws
-  port: '443'
-  server: 104.21.80.180
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 32'
-  network: ws
-  port: '443'
-  server: 104.24.0.1
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 33'
-  network: ws
-  port: '80'
-  server: 104.17.147.222
-  servername: vmess.lbw666.dpdns.org
-  tls: false
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 34'
-  network: ws
-  port: '80'
-  server: 104.17.147.222
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 35'
-  network: ws
-  port: '443'
-  server: 104.16.0.1
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 36'
-  network: ws
-  port: '443'
-  server: 172.67.156.116
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 37'
-  network: ws
-  port: '443'
-  server: 172.66.0.1
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: ''
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 38'
-  network: ws
-  port: '443'
-  server: 172.66.203.67
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: ''
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 39'
-  network: ws
-  port: '443'
-  server: 188.114.96.3
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 40'
-  network: ws
-  port: '443'
-  server: cf.877771.xyz
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 41'
-  network: ws
-  port: '443'
-  server: cf.877771.xyz
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 42'
-  network: ws
-  port: '443'
-  server: cf.877771.xyz
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: ''
-    path: /ws?ed=2048
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 43'
-  network: ws
-  port: '443'
-  server: cf.0sm.com
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 44'
-  network: ws
-  port: '443'
-  server: 169.197.141.159
-  servername: avgobeat.org
-  tls: true
-  type: vmess
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  ws-opts:
-    headers:
-      Host: ''
-    path: /linkvws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 45'
-  network: ws
-  port: '443'
-  server: 169.197.141.159
-  servername: avgobeat.org
-  tls: true
-  type: vmess
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  ws-opts:
-    headers:
-      Host: avgobeat.org
-    path: /linkvws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 46'
-  network: ws
-  port: '443'
-  server: 204.28.128.85
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  ws-opts:
-    headers:
-      Host: avgobeat.org
-    path: /linkvws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 47'
-  network: ws
-  port: '443'
-  server: 204.28.128.85
-  servername: avgobeat.org
-  tls: true
-  type: vmess
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  ws-opts:
-    headers:
-      Host: ''
-    path: /linkvws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 48'
-  network: ws
-  port: '8443'
-  server: 104.27.0.1
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 49'
-  network: ws
-  port: '8443'
-  server: 104.27.0.1
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 50'
   network: ws
   port: '8443'
   server: 104.21.0.1
@@ -959,21 +597,7 @@ proxies:
     path: /lMnsZUN4/
 - alterId: 0
   cipher: auto
-  name: '[B] 🇺🇸 美国 51'
-  network: ws
-  port: '8443'
-  server: 104.21.57.84
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 52'
+  name: '[B] 🇺🇸 美国 13'
   network: ws
   port: '8443'
   server: 104.21.91.53
@@ -987,21 +611,21 @@ proxies:
     path: /lMnsZUN4/
 - alterId: 0
   cipher: auto
-  name: '[B] 🇺🇸 美国 53'
+  name: '[B] 🇺🇸 美国 14'
   network: ws
   port: '8443'
-  server: 104.21.91.53
-  servername: ''
+  server: 104.24.0.1
+  servername: v2ray1.dozapp.xyz
   tls: true
   type: vmess
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   ws-opts:
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: ''
     path: /lMnsZUN4/
 - alterId: 0
   cipher: auto
-  name: '[B] 🇺🇸 美国 54'
+  name: '[B] 🇺🇸 美国 15'
   network: ws
   port: '8443'
   server: 104.24.0.1
@@ -1015,10 +639,10 @@ proxies:
     path: /lMnsZUN4/
 - alterId: 0
   cipher: auto
-  name: '[B] 🇺🇸 美国 55'
+  name: '[B] 🇺🇸 美国 16'
   network: ws
   port: '8443'
-  server: 104.26.0.1
+  server: 104.17.77.77
   servername: v2ray1.dozapp.xyz
   tls: true
   type: vmess
@@ -1028,22 +652,8 @@ proxies:
       Host: v2ray1.dozapp.xyz
     path: /lMnsZUN4/
 - alterId: 0
-  cipher: none
-  name: '[B] 🇺🇸 美国 56'
-  network: ws
-  port: '8443'
-  server: 104.17.77.77
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
   cipher: auto
-  name: '[B] 🇺🇸 美国 57'
+  name: '[B] 🇺🇸 美国 17'
   network: ws
   port: '8443'
   server: 104.17.77.77
@@ -1057,105 +667,7 @@ proxies:
     path: /lMnsZUN4/
 - alterId: 0
   cipher: auto
-  name: '[B] 🇺🇸 美国 58'
-  network: ws
-  port: '8443'
-  server: 104.18.0.1
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 59'
-  network: ws
-  port: '8443'
-  server: 104.18.19.2
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 60'
-  network: ws
-  port: '8443'
-  server: 104.18.32.47
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 61'
-  network: ws
-  port: '8443'
-  server: 104.19.250.20
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 62'
-  network: ws
-  port: '8443'
-  server: 172.67.167.78
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 63'
-  network: ws
-  port: '8443'
-  server: 172.67.167.78
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 64'
-  network: ws
-  port: '8443'
-  server: 172.67.161.144
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 65'
+  name: '[B] 🇺🇸 美国 18'
   network: ws
   port: '8443'
   server: 172.67.161.144
@@ -1169,7 +681,21 @@ proxies:
     path: /lMnsZUN4/
 - alterId: 0
   cipher: auto
-  name: '[B] 🇺🇸 美国 66'
+  name: '[B] 🇺🇸 美国 19'
+  network: ws
+  port: '8443'
+  server: 172.64.147.239
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇺🇸 美国 20'
   network: ws
   port: '8443'
   server: 172.64.155.209
@@ -1183,63 +709,7 @@ proxies:
     path: /lMnsZUN4/
 - alterId: 0
   cipher: auto
-  name: '[B] 🇺🇸 美国 67'
-  network: ws
-  port: '8443'
-  server: 172.64.80.1
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 68'
-  network: ws
-  port: '8443'
-  server: 172.66.0.1
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 69'
-  network: ws
-  port: '8443'
-  server: 188.114.96.3
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 70'
-  network: ws
-  port: '8443'
-  server: 188.114.99.137
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 71'
+  name: '[B] 🇺🇸 美国 21'
   network: ws
   port: '8443'
   server: chatgpt.com
@@ -1253,38 +723,10 @@ proxies:
     path: /lMnsZUN4/
 - alterId: 0
   cipher: auto
-  name: '[B] 🇺🇸 美国 72'
+  name: '[B] 🇺🇸 美国 22'
   network: ws
   port: '8443'
-  server: 104.21.57.84
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 73'
-  network: ws
-  port: '8443'
-  server: 104.24.0.1
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 74'
-  network: ws
-  port: '8443'
-  server: 104.25.0.1
+  server: 104.27.0.1
   servername: v2ray1.dozapp.xyz
   tls: true
   type: vmess
@@ -1295,10 +737,10 @@ proxies:
     path: /lMnsZUN4/
 - alterId: 0
   cipher: auto
-  name: '[B] 🇺🇸 美国 75'
+  name: '[B] 🇺🇸 美国 23'
   network: ws
   port: '8443'
-  server: 104.17.0.1
+  server: 104.26.0.1
   servername: v2ray1.dozapp.xyz
   tls: true
   type: vmess
@@ -1309,38 +751,10 @@ proxies:
     path: /lMnsZUN4/
 - alterId: 0
   cipher: auto
-  name: '[B] 🇺🇸 美国 76'
+  name: '[B] 🇺🇸 美国 24'
   network: ws
   port: '8443'
   server: 104.18.0.1
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 77'
-  network: ws
-  port: '8443'
-  server: 104.18.19.2
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 78'
-  network: ws
-  port: '8443'
-  server: 104.18.37.116
   servername: v2ray1.dozapp.xyz
   tls: true
   type: vmess
@@ -1351,7 +765,21 @@ proxies:
     path: /lMnsZUN4/
 - alterId: 0
   cipher: auto
-  name: '[B] 🇺🇸 美国 79'
+  name: '[B] 🇺🇸 美国 25'
+  network: ws
+  port: '8443'
+  server: 104.18.0.181
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇺🇸 美国 26'
   network: ws
   port: '8443'
   server: 104.16.0.1
@@ -1365,10 +793,10 @@ proxies:
     path: /lMnsZUN4/
 - alterId: 0
   cipher: auto
-  name: '[B] 🇺🇸 美国 80'
+  name: '[B] 🇺🇸 美国 27'
   network: ws
   port: '8443'
-  server: 172.67.84.174
+  server: 172.67.167.78
   servername: v2ray1.dozapp.xyz
   tls: true
   type: vmess
@@ -1379,7 +807,7 @@ proxies:
     path: /lMnsZUN4/
 - alterId: 0
   cipher: auto
-  name: '[B] 🇺🇸 美国 81'
+  name: '[B] 🇺🇸 美国 28'
   network: ws
   port: '8443'
   server: 172.64.147.239
@@ -1393,7 +821,7 @@ proxies:
     path: /lMnsZUN4/
 - alterId: 0
   cipher: auto
-  name: '[B] 🇺🇸 美国 82'
+  name: '[B] 🇺🇸 美国 29'
   network: ws
   port: '8443'
   server: 172.64.155.209
@@ -1407,63 +835,7 @@ proxies:
     path: /lMnsZUN4/
 - alterId: 0
   cipher: auto
-  name: '[B] 🇺🇸 美国 83'
-  network: ws
-  port: '8443'
-  server: 172.64.80.1
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 84'
-  network: ws
-  port: '8443'
-  server: 172.66.0.1
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 85'
-  network: ws
-  port: '8443'
-  server: 188.114.96.3
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 86'
-  network: ws
-  port: '8443'
-  server: 188.114.99.137
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 87'
+  name: '[B] 🇺🇸 美国 30'
   network: ws
   port: '8443'
   server: chatgpt.com
@@ -1475,174 +847,6 @@ proxies:
     headers:
       Host: ''
     path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇨🇦 加拿大 03'
-  network: ws
-  port: '443'
-  server: avgobeat.org
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  ws-opts:
-    headers:
-      Host: ''
-    path: /linkvws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇨🇦 加拿大 04'
-  network: ws
-  port: '443'
-  server: avgobeat.org
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  ws-opts:
-    headers:
-      Host: avgobeat.org
-    path: /linkvws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 88'
-  network: ws
-  port: '8443'
-  server: 188.114.97.6
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 89'
-  network: ws
-  port: '443'
-  server: 192.9.250.241
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  ws-opts:
-    headers:
-      Host: avgobeat.org
-    path: /linkvws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 90'
-  network: ws
-  port: '8443'
-  server: 162.159.140.245
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: ''
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 91'
-  network: ws
-  port: '443'
-  server: cf.090227.xyz
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: ''
-    path: /ws?ed=2048
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 92'
-  network: ws
-  port: '443'
-  server: cf.090227.xyz
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 93'
-  network: ws
-  port: '8443'
-  server: 162.159.140.245
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 94'
-  network: ws
-  port: '8443'
-  server: 188.114.97.3
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 95'
-  network: ws
-  port: '443'
-  server: 192.9.250.241
-  servername: avgobeat.org
-  tls: true
-  type: vmess
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  ws-opts:
-    headers:
-      Host: ''
-    path: /linkvws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇺🇸 美国 96'
-  network: ws
-  port: '443'
-  server: cf.090227.xyz
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇭🇰 香港 01'
-  network: ws
-  port: '443'
-  server: opera-bedding-logistics-ciao.trycloudflare.com
-  servername: opera-bedding-logistics-ciao.trycloudflare.com
-  tls: true
-  type: vmess
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
-  ws-opts:
-    headers:
-      Host: opera-bedding-logistics-ciao.trycloudflare.com
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
 - flow: ''
   name: '[C] 🇯🇵 日本 01'
   network: ws
@@ -1660,7 +864,7 @@ proxies:
       Host: itunes.apple.com
     path: '%2Fws'
 - flow: ''
-  name: '[C] 🇺🇸 美国 97'
+  name: '[C] 🇺🇸 美国 31'
   network: ws
   port: 443
   reality-opts:
@@ -1708,7 +912,7 @@ proxies:
       Host: itunes.apple.com
     path: '%2Fws'
 - flow: ''
-  name: '[C] 🇺🇸 美国 98'
+  name: '[C] 🇺🇸 美国 32'
   network: ws
   port: 443
   reality-opts:
@@ -1724,7 +928,7 @@ proxies:
       Host: itunes.apple.com
     path: '%2Fws'
 - flow: ''
-  name: '[C] 🇭🇰 香港 02'
+  name: '[C] 🇭🇰 香港 06'
   network: ws
   port: 1891
   server: 216.236.51.62
@@ -1737,7 +941,7 @@ proxies:
       Host: senflarelink-node-ze0qm5.pages.dev
     path: '%2F'
 - flow: ''
-  name: '[C] 🇰🇷 韩国 01'
+  name: '[C] 🇰🇷 韩国 02'
   network: ws
   port: 18245
   server: 211.219.251.27
@@ -1795,7 +999,7 @@ proxies:
     headers:
       Host: avgobeat.org
     path: /linkvws
-- name: '[D] 🇺🇸 美国 99'
+- name: '[D] 🇺🇸 美国 33'
   network: ws
   port: 443
   server: 109.224.231.4
@@ -1805,7 +1009,7 @@ proxies:
   uuid: 3e0d1767-7d1b-49ca-80b1-134926d6aaac
   ws-opts:
     path: '%2Fvless'
-- name: '[D] 🇩🇪 德国 02'
+- name: '[D] 🇩🇪 德国 05'
   network: ws
   port: 443
   server: wallweb-c24d-3e0d-2uwfg2.cranl.net
@@ -1815,7 +1019,7 @@ proxies:
   uuid: 3e0d1767-7d1b-49ca-80b1-134926d6aaac
   ws-opts:
     path: '%2Fvless'
-- name: '[D] 🌍 其它地区 02'
+- name: '[D] 🌍 其它地区 09'
   network: ws
   port: 443
   server: wallweb-dd2e-69e6-ilg7rc.cranl.net
@@ -1825,7 +1029,7 @@ proxies:
   uuid: 69e67b28-2e41-4ded-b66e-5a1bba9d4cfd
   ws-opts:
     path: '%2Fvless'
-- name: '[D] CH 02'
+- name: '[D] CH 01'
   network: ws
   port: 443
   server: 194.147.173.117
@@ -1849,7 +1053,7 @@ proxies:
   tls: false
   type: vless
   uuid: 88888888-8888-8888-8888-888888888888
-- name: '[D] 🌍 其它地区 03'
+- name: '[D] 🌍 其它地区 10'
   network: tcp
   port: 443
   reality-opts:
@@ -1874,7 +1078,7 @@ proxies:
   type: vless
   uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
 - flow: xtls-rprx-vision
-  name: '[D] 🇩🇪 德国 03'
+  name: '[D] 🇩🇪 德国 06'
   network: tcp
   port: 8443
   reality-opts:
@@ -1887,7 +1091,7 @@ proxies:
   uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '[D] 🇩🇪 德国 04'
+  name: '[D] 🇩🇪 德国 07'
   network: tcp
   port: 443
   reality-opts:
@@ -1900,7 +1104,7 @@ proxies:
   uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '[D] 🇩🇪 德国 05'
+  name: '[D] 🇩🇪 德国 08'
   network: tcp
   port: 443
   reality-opts:
@@ -1914,7 +1118,7 @@ proxies:
   ws-opts:
     headers:
       Host: 1.3.3.7
-- name: '[D] 🇩🇪 德国 06'
+- name: '[D] 🇩🇪 德国 09'
   network: tcp
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
@@ -1933,7 +1137,7 @@ proxies:
   type: vless
   uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
 - flow: xtls-rprx-vision
-  name: '[D] 🌍 其它地区 04'
+  name: '[D] 🌍 其它地区 11'
   network: tcp
   port: 2083
   reality-opts:
@@ -1944,7 +1148,7 @@ proxies:
   tls: false
   type: vless
   uuid: b56a7590-d6fc-461f-8bbf-bbaa02e33747
-- name: '[D] 🇫🇷 法国 07'
+- name: '[D] 🇫🇷 法国 04'
   network: tcp
   port: 443
   reality-opts:
@@ -1955,7 +1159,7 @@ proxies:
   tls: false
   type: vless
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- name: '[D] 🌍 其它地区 05'
+- name: '[D] 🌍 其它地区 12'
   network: tcp
   port: 443
   reality-opts:
@@ -1968,7 +1172,7 @@ proxies:
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '[D] 🇩🇪 德国 07'
+  name: '[D] 🇩🇪 德国 10'
   network: tcp
   port: 443
   reality-opts:
@@ -1980,7 +1184,7 @@ proxies:
   type: vless
   uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
 - client-fingerprint: firefox
-  name: '[D] 🌍 其它地区 06'
+  name: '[D] 🌍 其它地区 13'
   network: tcp
   port: 443
   reality-opts:
@@ -1992,7 +1196,7 @@ proxies:
   type: vless
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
 - client-fingerprint: firefox
-  name: '[D] 🌍 其它地区 07'
+  name: '[D] 🌍 其它地区 14'
   network: tcp
   port: 443
   reality-opts:
@@ -2004,7 +1208,7 @@ proxies:
   type: vless
   uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
 - client-fingerprint: firefox
-  name: '[D] EE 02'
+  name: '[D] EE 01'
   network: tcp
   port: 443
   reality-opts:
@@ -2017,7 +1221,7 @@ proxies:
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '[D] 🌍 其它地区 08'
+  name: '[D] 🌍 其它地区 15'
   network: tcp
   port: 443
   reality-opts:
@@ -2029,7 +1233,7 @@ proxies:
   type: vless
   uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
 - client-fingerprint: firefox
-  name: '[D] EE 03'
+  name: '[D] EE 02'
   network: tcp
   port: 443
   reality-opts:
@@ -2040,7 +1244,7 @@ proxies:
   tls: false
   type: vless
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- name: '[D] 🌍 其它地区 09'
+- name: '[D] 🌍 其它地区 16'
   network: grpc
   port: 443
   server: 144.31.171.1
@@ -2050,7 +1254,7 @@ proxies:
   uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
 - alterId: 0
   cipher: auto
-  name: '[D] 🇺🇸 美国 100'
+  name: '[D] 🇺🇸 美国 34'
   network: ws
   port: '443'
   server: www.shopify.com
@@ -2064,7 +1268,7 @@ proxies:
     path: /hls/cctv5phd.m3u8
 - alterId: 0
   cipher: auto
-  name: '[D] 🇺🇸 美国 101'
+  name: '[D] 🇺🇸 美国 35'
   network: ws
   port: '443'
   server: 188.114.99.137
@@ -2078,7 +1282,7 @@ proxies:
     path: /hls/cctv5phd.m3u8
 - alterId: 0
   cipher: auto
-  name: '[D] 🇺🇸 美国 102'
+  name: '[D] 🇺🇸 美国 36'
   network: ws
   port: '443'
   server: 104.18.42.163
@@ -2092,7 +1296,7 @@ proxies:
     path: /hls/cctv5phd.m3u8
 - alterId: 0
   cipher: auto
-  name: '[D] 🇺🇸 美国 103'
+  name: '[D] 🇺🇸 美国 37'
   network: ws
   port: '443'
   server: 172.64.145.93
@@ -2106,7 +1310,7 @@ proxies:
     path: /hls/cctv5phd.m3u8
 - alterId: 0
   cipher: auto
-  name: '[D] 🇺🇸 美国 104'
+  name: '[D] 🇺🇸 美国 38'
   network: ws
   port: '443'
   server: 172.67.190.164

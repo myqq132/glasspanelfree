@@ -14,20 +14,6 @@ proxies:
   name: '[B] 🇸🇬 新加坡 02'
   network: ws
   port: '8443'
-  server: news.zoom.us
-  servername: matrix.phonicsindia.mobi
-  tls: true
-  type: vmess
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  ws-opts:
-    headers:
-      Host: ''
-    path: ''
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇸🇬 新加坡 03'
-  network: ws
-  port: '8443'
   server: 141.193.213.20
   servername: ''
   tls: true
@@ -39,7 +25,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 04'
+  name: '[B] 🇸🇬 新加坡 03'
   network: ws
   port: '8443'
   server: 141.193.213.21
@@ -53,7 +39,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 05'
+  name: '[B] 🇸🇬 新加坡 04'
   network: ws
   port: '8443'
   server: 141.193.213.21
@@ -67,7 +53,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 06'
+  name: '[B] 🇸🇬 新加坡 05'
   network: ws
   port: '8443'
   server: news.zoom.us
@@ -78,6 +64,20 @@ proxies:
   ws-opts:
     headers:
       Host: ''
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇸🇬 新加坡 06'
+  network: ws
+  port: '8443'
+  server: news.zoom.us
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  ws-opts:
+    headers:
+      Host: matrix.phonicsindia.mobi
     path: /
 - alterId: 0
   cipher: auto
@@ -141,14 +141,14 @@ proxies:
   network: ws
   port: '8443'
   server: news.zoom.us
-  servername: ''
+  servername: matrix.phonicsindia.mobi
   tls: true
   type: vmess
   uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
   ws-opts:
     headers:
-      Host: matrix.phonicsindia.mobi
-    path: /
+      Host: ''
+    path: ''
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '[C] 🇸🇬 新加坡 12'
