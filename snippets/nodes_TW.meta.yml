@@ -1,7 +1,14 @@
 proxies:
+- name: '[C] 🇨🇳 台湾 01'
+  network: tcp
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: zhilegelian444.bpca2026.top
+  sni: zhilegelian444.bpca2026.top
+  type: trojan
 - client-fingerprint: ios
   flow: xtls-rprx-vision
-  name: '[D] 🇨🇳 台湾 01'
+  name: '[D] 🇨🇳 台湾 02'
   network: tcp
   port: 19482
   reality-opts:
@@ -11,4 +18,4 @@ proxies:
   servername: swdist.apple.com
   tls: false
   type: vless
-  uuid: a76b07ff-6fde-48d3-9c00-17a17ec3850d
+  uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
