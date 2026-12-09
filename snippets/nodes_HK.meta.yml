@@ -1,19 +1,33 @@
 proxies:
+- name: '[B] 🇭🇰 香港 01'
+  password: 3f52181c-f676-41df-a4cb-22254d1e37fc
+  port: 443
+  server: 42.200.172.132
+  skip-cert-verify: true
+  tls: false
+  type: hysteria2
+- name: '[B] 🇭🇰 香港 02'
+  password: 7415a863-b0db-4992-b262-5327735aad26
+  port: 443
+  server: 42.200.172.132
+  sni: www.78778m.cn
+  tls: false
+  type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[B] 🇭🇰 香港 01'
+  name: '[B] 🇭🇰 香港 03'
   network: ws
   port: '443'
-  server: flu-chubby-lifetime-pound.trycloudflare.com
-  servername: flu-chubby-lifetime-pound.trycloudflare.com
+  server: weighted-cole-firmware-das.trycloudflare.com
+  servername: weighted-cole-firmware-das.trycloudflare.com
   tls: true
   type: vmess
   uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
   ws-opts:
     headers:
-      Host: flu-chubby-lifetime-pound.trycloudflare.com
+      Host: weighted-cole-firmware-das.trycloudflare.com
     path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
-- name: '[C] 🇭🇰 香港 02'
+- name: '[C] 🇭🇰 香港 04'
   network: tcp
   password: 9ec9f3de-cb43-418e-9377-22e5e404c784
   port: 27110
@@ -23,7 +37,7 @@ proxies:
   type: trojan
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[C] 🇭🇰 香港 03'
+  name: '[C] 🇭🇰 香港 05'
   network: tcp
   port: 443
   reality-opts:
