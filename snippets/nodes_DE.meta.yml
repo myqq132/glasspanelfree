@@ -1,6 +1,13 @@
 proxies:
+- name: '[D] 🇩🇪 德国 01'
+  network: tcp
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  sni: hk.catxstar.com
+  type: trojan
 - flow: xtls-rprx-vision
-  name: '[D] 🇩🇪 德国 03'
+  name: '[D] 🇩🇪 德国 04'
   network: tcp
   port: 443
   reality-opts:
@@ -11,15 +18,16 @@ proxies:
   tls: false
   type: vless
   uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- client-fingerprint: chrome
-  name: '[D] 🇩🇪 德国 04'
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[D] 🇩🇪 德国 05'
   network: tcp
-  port: 3393
-  reality-opts:
-    public-key: UOa0v_JpSPRPMO6ABMM7tIir-GclotOVfnbI2WqJGVE
-    short-id: '!!str 9791feaccc1ca4d8'
-  server: 4263735de24626gem.garluma.ir
-  servername: www.hetzner.com
-  tls: false
+  port: 443
+  server: 24c-48cf-8-de-d.vitaminp.ir
+  servername: 24c-48cf-8-de-d.vitaminp.ir
+  tls: true
   type: vless
-  uuid: 845f5627-0cbb-4bd1-b1ce-f50836a18ee9
+  uuid: 109fe686-024c-48cf-8f74-6a8e938a0464

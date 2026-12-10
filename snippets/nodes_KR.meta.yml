@@ -1,1 +1,14 @@
-proxies: []
+proxies:
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[C] 🇰🇷 韩国 01'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
+    short-id: '!!str bd4d01addd9e9d51'
+  server: 107.149.126.46
+  servername: www.17173.com
+  tls: false
+  type: vless
+  uuid: 46e9a934-6a89-48c2-9832-38cfc70ea8d9
