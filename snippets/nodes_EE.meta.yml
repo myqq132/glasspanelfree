@@ -1,1 +1,14 @@
-proxies: []
+proxies:
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[D] EE 01'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
+    short-id: '!!str a712c20c9ae9fc24'
+  server: 212.2.36.103
+  servername: e9cc2et.se-p1.hopnode.icu
+  tls: false
+  type: vless
+  uuid: 6b15d456-3843-411d-9812-da7a57df4e0a

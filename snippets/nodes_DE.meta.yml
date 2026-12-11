@@ -1,13 +1,32 @@
 proxies:
-- name: '[D] 🇩🇪 德国 01'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '[D] 🇩🇪 德国 01'
   network: tcp
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  sni: hk.catxstar.com
-  type: trojan
+  port: 443
+  reality-opts:
+    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
+    short-id: '!!str 7a0120ca0e48b68d'
+  server: 212.17.225.65
+  servername: ger10.starmy.store
+  tls: false
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '[D] 🇩🇪 德国 02'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg
+    short-id: '!!str f7d0420b8ab26060'
+  server: 130.78.23.12
+  servername: de3.global-cdn.org
+  tls: false
+  type: vless
+  uuid: 2b884bbc-5674-4360-a782-62189b5ec314
 - flow: xtls-rprx-vision
-  name: '[D] 🇩🇪 德国 04'
+  name: '[D] 🇩🇪 德国 03'
   network: tcp
   port: 443
   reality-opts:
@@ -18,16 +37,3 @@ proxies:
   tls: false
   type: vless
   uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[D] 🇩🇪 德国 05'
-  network: tcp
-  port: 443
-  server: 24c-48cf-8-de-d.vitaminp.ir
-  servername: 24c-48cf-8-de-d.vitaminp.ir
-  tls: true
-  type: vless
-  uuid: 109fe686-024c-48cf-8f74-6a8e938a0464

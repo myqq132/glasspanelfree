@@ -1,25 +1,7 @@
 proxies:
-- fingerprint: firefox
-  name: '[B] 🇫🇷 法国 01'
-  password: vpn_8347589144_51_41073278
-  port: 8444
-  server: 64.188.83.71
-  sni: cf.ymni.org
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  fingerprint: firefox
-  name: '[B] 🇫🇷 法国 02'
-  password: vpn_8347589144_51_41073278
-  port: 8444
-  server: 64.188.83.71
-  sni: cf.ymni.org
-  tls: false
-  type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[B] 🇫🇷 法国 03'
+  name: '[B] 🇫🇷 法国 01'
   network: ws
   port: '443'
   server: 216.106.187.137
@@ -33,7 +15,7 @@ proxies:
     path: /linkvws
 - alterId: 0
   cipher: auto
-  name: '[B] 🇫🇷 法国 04'
+  name: '[B] 🇫🇷 法国 02'
   network: ws
   port: '443'
   server: 216.106.187.137
@@ -47,7 +29,21 @@ proxies:
     path: /linkvws
 - alterId: 0
   cipher: auto
-  name: '[B] 🇫🇷 法国 05'
+  name: '[B] 🇫🇷 法国 03'
+  network: ws
+  port: '443'
+  server: avgobeat.org
+  servername: avgobeat.org
+  tls: true
+  type: vmess
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    headers:
+      Host: avgobeat.org
+    path: /linkvws
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇫🇷 法国 04'
   network: ws
   port: '443'
   server: avgobeat.org
@@ -57,5 +53,5 @@ proxies:
   uuid: ee716238-0808-4db5-a6be-145dab475114
   ws-opts:
     headers:
-      Host: avgobeat.org
+      Host: ''
     path: /linkvws

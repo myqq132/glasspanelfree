@@ -56,7 +56,7 @@ proxies:
   name: '[B] 🇸🇬 新加坡 05'
   network: ws
   port: '8443'
-  server: news.zoom.us
+  server: 188.114.99.137
   servername: matrix.phonicsindia.mobi
   tls: true
   type: vmess
@@ -70,7 +70,7 @@ proxies:
   name: '[B] 🇸🇬 新加坡 06'
   network: ws
   port: '8443'
-  server: 141.193.213.20
+  server: news.zoom.us
   servername: matrix.phonicsindia.mobi
   tls: true
   type: vmess
@@ -91,11 +91,25 @@ proxies:
   uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
   ws-opts:
     headers:
+      Host: ''
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇸🇬 新加坡 08'
+  network: ws
+  port: '8443'
+  server: 141.193.213.20
+  servername: matrix.phonicsindia.mobi
+  tls: true
+  type: vmess
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  ws-opts:
+    headers:
       Host: matrix.phonicsindia.mobi
     path: ''
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 08'
+  name: '[B] 🇸🇬 新加坡 09'
   network: ws
   port: '8443'
   server: 141.193.213.20
@@ -109,24 +123,10 @@ proxies:
     path: ''
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 09'
-  network: ws
-  port: '8443'
-  server: 141.193.213.21
-  servername: matrix.phonicsindia.mobi
-  tls: true
-  type: vmess
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  ws-opts:
-    headers:
-      Host: ''
-    path: ''
-- alterId: 0
-  cipher: auto
   name: '[B] 🇸🇬 新加坡 10'
   network: ws
   port: '8443'
-  server: news.zoom.us
+  server: 141.193.213.21
   servername: matrix.phonicsindia.mobi
   tls: true
   type: vmess
@@ -141,7 +141,21 @@ proxies:
   network: ws
   port: '8443'
   server: news.zoom.us
-  servername: ''
+  servername: matrix.phonicsindia.mobi
+  tls: true
+  type: vmess
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  ws-opts:
+    headers:
+      Host: ''
+    path: ''
+- alterId: 0
+  cipher: chacha20-poly1305
+  name: '[B] 🇸🇬 新加坡 12'
+  network: ws
+  port: '8443'
+  server: news.zoom.us
+  servername: matrix.phonicsindia.mobi
   tls: true
   type: vmess
   uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
@@ -151,26 +165,22 @@ proxies:
     path: /
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[C] 🇸🇬 新加坡 12'
+  name: '[C] 🇸🇬 新加坡 13'
   network: tcp
-  port: 46977
+  port: 443
   reality-opts:
-    public-key: RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0
-    short-id: '!!str '
-  server: 156.245.144.61
-  servername: www.amazon.com
+    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
+    short-id: '!!str d775f62d2182fd20'
+  server: 107.149.188.172
+  servername: www.17173.com
   tls: false
   type: vless
-  uuid: 00c97b16-a2a2-4ed8-be63-67ca6a6163d4
-- client-fingerprint: firefox
-  name: '[D] 🇸🇬 新加坡 13'
-  network: tcp
-  port: 21004
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: '!!str 4e0418d648f86141'
-  server: 103.106.229.177
-  servername: www.cloudflare.com
+  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
+- name: '[C] 🇸🇬 新加坡 14'
+  password: WYkP20f6ry2XbFsvQV1T4PPR
+  port: 50000
+  server: 13.214.136.57
+  skip-cert-verify: true
+  sni: sg-transit-2.nebulacloud.win
   tls: false
-  type: vless
-  uuid: 67952583-8572-42e1-943d-0602794f885b
+  type: hysteria2

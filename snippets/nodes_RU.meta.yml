@@ -12,11 +12,17 @@ proxies:
   type: vless
   uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
   name: '[D] 🇷🇺 俄罗斯 02'
-  port: 8443
-  server: nl.alpheratzz.org
-  servername: api-v2-6b128932.vmagnum.win
-  tls: true
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+    short-id: '!!str 1463e3da6fb051f8'
+  server: 45.92.143.22
+  servername: 95e489t.pl17.hopnode.icu
+  tls: false
   type: vless
-  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  ws-opts:
+    headers:
+      Host: 95e489t.pl17.hopnode.icu
