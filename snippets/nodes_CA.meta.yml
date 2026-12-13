@@ -1,1 +1,25 @@
-proxies: []
+proxies:
+- name: '[B] 🇨🇦 加拿大 01'
+  password: ZdckBHkteo9SFxcbcz7dVPw1
+  port: 34433
+  server: sync.lvregina.top
+  skip-cert-verify: true
+  sni: sync.lvregina.top
+  tls: false
+  type: hysteria2
+- name: '[B] 🇨🇦 加拿大 02'
+  password: 843cb179-12a6-4d45-9df3-7fb6e8ae0ac9
+  port: 443
+  server: 194.93.61.173
+  sni: nether.cxhub.su
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  name: '[B] 🇨🇦 加拿大 03'
+  password: 843cb179-12a6-4d45-9df3-7fb6e8ae0ac9
+  port: 443
+  server: 194.93.61.173
+  sni: nether.cxhub.su
+  tls: false
+  type: hysteria2
