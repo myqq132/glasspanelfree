@@ -1,9 +1,10 @@
 proxies:
 - name: '[B] 🇸🇬 新加坡 01'
-  password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
-  port: 37447
-  server: 31.56.184.37
-  sni: sin.wolfrzb.com
+  password: f87376e17da040ed04c9665ce8972930
+  port: 50160
+  server: 138.2.73.238
+  skip-cert-verify: true
+  sni: www.bing.com%2Csg
   tls: false
   type: hysteria2
 - alterId: 0
@@ -37,7 +38,7 @@ proxies:
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
-  cipher: none
+  cipher: auto
   name: '[B] 🇸🇬 新加坡 05'
   network: tcp
   port: '1270'
@@ -81,7 +82,7 @@ proxies:
   name: '[B] 🇸🇬 新加坡 09'
   network: tcp
   port: '11371'
-  server: 178.83.114.78
+  server: 178.83.114.69
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -91,7 +92,7 @@ proxies:
   name: '[B] 🇸🇬 新加坡 10'
   network: tcp
   port: '1270'
-  server: 178.83.114.8
+  server: 178.83.114.71
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -100,8 +101,8 @@ proxies:
   cipher: auto
   name: '[B] 🇸🇬 新加坡 11'
   network: tcp
-  port: '1270'
-  server: 178.83.114.80
+  port: '11371'
+  server: 178.83.114.78
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -109,6 +110,16 @@ proxies:
 - alterId: 0
   cipher: auto
   name: '[B] 🇸🇬 新加坡 12'
+  network: tcp
+  port: '1270'
+  server: 178.83.114.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇸🇬 新加坡 13'
   network: tcp
   port: '11371'
   server: 178.83.114.87
@@ -118,7 +129,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 13'
+  name: '[B] 🇸🇬 新加坡 14'
   network: tcp
   port: '1270'
   server: 178.83.114.89
@@ -128,7 +139,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 14'
+  name: '[B] 🇸🇬 新加坡 15'
   network: tcp
   port: '11371'
   server: 178.83.114.96
@@ -138,7 +149,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 15'
+  name: '[B] 🇸🇬 新加坡 16'
   network: tcp
   port: '1270'
   server: 178.83.114.98
@@ -148,7 +159,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 16'
+  name: '[B] 🇸🇬 新加坡 17'
   network: tcp
   port: '1270'
   server: 178.83.114.107
@@ -158,7 +169,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 17'
+  name: '[B] 🇸🇬 新加坡 18'
   network: tcp
   port: '11371'
   server: 178.83.114.105
@@ -168,7 +179,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 18'
+  name: '[B] 🇸🇬 新加坡 19'
   network: tcp
   port: '11371'
   server: 178.83.114.114
@@ -178,7 +189,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 19'
+  name: '[B] 🇸🇬 新加坡 20'
   network: tcp
   port: '1270'
   server: 178.83.114.116
@@ -188,7 +199,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 20'
+  name: '[B] 🇸🇬 新加坡 21'
   network: tcp
   port: '11371'
   server: 178.83.114.15
@@ -198,7 +209,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 21'
+  name: '[B] 🇸🇬 新加坡 22'
   network: tcp
   port: '1270'
   server: 178.83.114.17
@@ -208,7 +219,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 22'
+  name: '[B] 🇸🇬 新加坡 23'
   network: tcp
   port: '11371'
   server: 178.83.114.24
@@ -218,7 +229,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 23'
+  name: '[B] 🇸🇬 新加坡 24'
   network: tcp
   port: '1270'
   server: 178.83.114.26
@@ -228,7 +239,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 24'
+  name: '[B] 🇸🇬 新加坡 25'
   network: tcp
   port: '11371'
   server: 178.83.114.33
@@ -238,7 +249,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 25'
+  name: '[B] 🇸🇬 新加坡 26'
   network: tcp
   port: '1270'
   server: 178.83.114.35
@@ -248,7 +259,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 26'
+  name: '[B] 🇸🇬 新加坡 27'
   network: tcp
   port: '1270'
   server: 149.88.107.51
@@ -258,7 +269,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 27'
+  name: '[B] 🇸🇬 新加坡 28'
   network: tcp
   port: '18000'
   server: 149.88.23.202
@@ -268,7 +279,7 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 28'
+  name: '[B] 🇸🇬 新加坡 29'
   network: tcp
   port: '18000'
   server: 149.88.23.207
@@ -278,7 +289,7 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 29'
+  name: '[B] 🇸🇬 新加坡 30'
   network: ws
   port: '54327'
   server: 8.222.172.146
@@ -292,7 +303,7 @@ proxies:
     path: /pages
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 30'
+  name: '[B] 🇸🇬 新加坡 31'
   network: ws
   port: '54327'
   server: 8.222.172.146
@@ -306,7 +317,7 @@ proxies:
     path: /pages
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 31'
+  name: '[B] 🇸🇬 新加坡 32'
   network: raw
   port: '18000'
   server: 149.88.23.207
@@ -316,20 +327,10 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 32'
-  network: tcp
-  port: '11371'
-  server: 178.83.114.69
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
   name: '[B] 🇸🇬 新加坡 33'
   network: tcp
   port: '1270'
-  server: 178.83.114.71
+  server: 178.83.114.80
   servername: xmfhlpy.com
   tls: true
   type: vmess

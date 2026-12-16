@@ -1,12 +1,66 @@
 proxies:
 - name: '[B] 🇰🇷 韩国 01'
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  port: 50160
+  server: 152-69-231-175.liao.kdns.fr
+  skip-cert-verify: true
+  tls: false
+  type: hysteria2
+- name: '[B] 🇰🇷 韩国 02'
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  port: 50160
+  server: 152.69.231.175
+  skip-cert-verify: true
+  sni: 152-69-231-175.liao.kdns.fr
+  tls: false
+  type: hysteria2
+- name: '[B] 🇰🇷 韩国 03'
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  port: 50160
+  server: 152.69.231.175
+  skip-cert-verify: true
+  tls: false
+  type: hysteria2
+- name: '[B] 🇰🇷 韩国 04'
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  port: 50160
+  server: 152.69.231.175
+  skip-cert-verify: true
+  sni: 152.69.231.175
+  tls: false
+  type: hysteria2
+- name: '[B] 🇰🇷 韩国 05'
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  port: 50160
+  server: 152.69.231.175
+  skip-cert-verify: true
+  sni: 152.69.231.175%2Ckr
+  tls: false
+  type: hysteria2
+- name: '[B] 🇰🇷 韩国 06'
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  port: 50160
+  server: 152.69.231.175
+  skip-cert-verify: true
+  sni: 'off'
+  tls: false
+  type: hysteria2
+- name: '[B] 🇰🇷 韩国 07'
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  port: 50160
+  server: 152.69.231.175
+  skip-cert-verify: true
+  sni: off%2Ckr
+  tls: false
+  type: hysteria2
+- name: '[B] 🇰🇷 韩国 08'
   password: 1671a252e2a97dc2bda4e515475931da
   port: 50160
   server: 132.226.226.189
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- name: '[B] 🇰🇷 韩国 02'
+- name: '[B] 🇰🇷 韩国 09'
   password: 1671a252e2a97dc2bda4e515475931da
   port: 50160
   server: 132.226.226.189
@@ -14,7 +68,7 @@ proxies:
   sni: 132.226.226.189
   tls: false
   type: hysteria2
-- name: '[B] 🇰🇷 韩国 03'
+- name: '[B] 🇰🇷 韩国 10'
   password: 1671a252e2a97dc2bda4e515475931da
   port: 50160
   server: 132.226.226.189
@@ -22,7 +76,7 @@ proxies:
   sni: 132.226.226.189%2Ckr
   tls: false
   type: hysteria2
-- name: '[B] 🇰🇷 韩国 04'
+- name: '[B] 🇰🇷 韩国 11'
   password: 1671a252e2a97dc2bda4e515475931da
   port: 50160
   server: 132.226.226.189
@@ -30,7 +84,7 @@ proxies:
   sni: www.bing.com
   tls: false
   type: hysteria2
-- name: '[B] 🇰🇷 韩国 05'
+- name: '[B] 🇰🇷 韩国 12'
   password: 1671a252e2a97dc2bda4e515475931da
   port: 50160
   server: 132.226.226.189
@@ -38,14 +92,14 @@ proxies:
   sni: www.bing.com%2Ckr
   tls: false
   type: hysteria2
-- name: '[B] 🇰🇷 韩国 06'
+- name: '[B] 🇰🇷 韩国 13'
   password: maintell
   port: 2053
   server: 152.70.237.123
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- name: '[B] 🇰🇷 韩国 07'
+- name: '[B] 🇰🇷 韩国 14'
   password: maintell
   port: 2053
   server: 152.70.237.123
@@ -53,7 +107,7 @@ proxies:
   sni: 152.70.237.123
   tls: false
   type: hysteria2
-- name: '[B] 🇰🇷 韩国 08'
+- name: '[B] 🇰🇷 韩国 15'
   password: maintell
   port: 2053
   server: 152.70.237.123
@@ -61,7 +115,7 @@ proxies:
   sni: 152.70.237.123%2Ckr
   tls: false
   type: hysteria2
-- name: '[B] 🇰🇷 韩国 09'
+- name: '[B] 🇰🇷 韩国 16'
   password: maintell
   port: 2053
   server: 152.70.237.123
@@ -69,7 +123,7 @@ proxies:
   sni: 152.70.237.123%2Ckr%2Ckr
   tls: false
   type: hysteria2
-- name: '[B] 🇰🇷 韩国 10'
+- name: '[B] 🇰🇷 韩国 17'
   password: maintell
   port: 2053
   server: 152.70.237.123
@@ -77,7 +131,7 @@ proxies:
   sni: bing.com
   tls: false
   type: hysteria2
-- name: '[B] 🇰🇷 韩国 11'
+- name: '[B] 🇰🇷 韩国 18'
   password: maintell
   port: 2053
   server: 152.70.237.123
@@ -85,7 +139,7 @@ proxies:
   sni: bing.comsocks5%3A%2F%2F152.70.237.238%3A3128
   tls: false
   type: hysteria2
-- name: '[B] 🇰🇷 韩国 12'
+- name: '[B] 🇰🇷 韩国 19'
   password: maintell
   port: 2053
   server: 152.70.237.123
@@ -93,7 +147,7 @@ proxies:
   sni: bing.comsocks5%3A%2F%2F152.70.237.238%3A3128%2Ckr
   tls: false
   type: hysteria2
-- name: '[B] 🇰🇷 韩国 13'
+- name: '[B] 🇰🇷 韩国 20'
   password: maintell
   port: 2053
   server: 152.70.237.123
@@ -103,7 +157,7 @@ proxies:
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[B] 🇰🇷 韩国 14'
+  name: '[B] 🇰🇷 韩国 21'
   network: tcp
   port: '1270'
   server: 217.216.246.8
@@ -113,21 +167,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇰🇷 韩国 15'
-  network: ws
-  port: '23620'
-  server: 161.118.136.62
-  servername: 161.118.136.62
-  tls: false
-  type: vmess
-  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
-  ws-opts:
-    headers:
-      Host: 161.118.136.62
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇰🇷 韩国 16'
+  name: '[B] 🇰🇷 韩国 22'
   network: ws
   port: '23620'
   server: 161.118.136.62
@@ -141,7 +181,21 @@ proxies:
     path: ''
 - alterId: 0
   cipher: auto
-  name: '[B] 🇰🇷 韩国 17'
+  name: '[B] 🇰🇷 韩国 23'
+  network: ws
+  port: '23620'
+  server: 161.118.136.62
+  servername: 161.118.136.62
+  tls: false
+  type: vmess
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  ws-opts:
+    headers:
+      Host: 161.118.136.62
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇰🇷 韩国 24'
   network: ws
   port: '23620'
   server: 161.118.136.62
