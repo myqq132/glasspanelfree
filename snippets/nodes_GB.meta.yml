@@ -12,7 +12,6 @@ proxies:
   port: 13337
   server: 128.254.186.146
   skip-cert-verify: true
-  sni: 127.0.0.1
   tls: false
   type: hysteria2
 - name: '[B] 🇬🇧 英国 03'
@@ -20,38 +19,38 @@ proxies:
   port: 13337
   server: 128.254.186.146
   skip-cert-verify: true
-  sni: mother-earth.fyi
+  sni: 127.0.0.1
   tls: false
   type: hysteria2
 - name: '[B] 🇬🇧 英国 04'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
-  server: 128.254.186.163
+  server: 128.254.186.146
   skip-cert-verify: true
+  sni: 128.254.186.146
   tls: false
   type: hysteria2
 - name: '[B] 🇬🇧 英国 05'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
-  server: 128.254.186.163
+  server: 128.254.186.146
   skip-cert-verify: true
-  sni: 128.254.186.163
+  sni: mother-earth.fyi
   tls: false
   type: hysteria2
 - name: '[B] 🇬🇧 英国 06'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
-  server: 128.254.186.163
+  server: 128.254.186.146
   skip-cert-verify: true
-  sni: mother-earth.fyi
+  sni: 'off'
   tls: false
   type: hysteria2
 - name: '[B] 🇬🇧 英国 07'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
-  server: 128.254.186.163
+  server: 128.254.186.213
   skip-cert-verify: true
-  sni: 'off'
   tls: false
   type: hysteria2
 - name: '[B] 🇬🇧 英国 08'
@@ -59,46 +58,46 @@ proxies:
   port: 13337
   server: 128.254.186.213
   skip-cert-verify: true
-  sni: mother-earth.fyi%23
+  sni: 128.254.186.213
   tls: false
   type: hysteria2
 - name: '[B] 🇬🇧 英国 09'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.213
+  skip-cert-verify: true
+  sni: mother-earth.fyi%23
+  tls: false
+  type: hysteria2
+- name: '[B] 🇬🇧 英国 10'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.38
   skip-cert-verify: true
   tls: false
   type: hysteria2
-- name: '[B] 🇬🇧 英国 10'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.82
-  skip-cert-verify: true
-  sni: 127.0.0.1
-  tls: false
-  type: hysteria2
 - name: '[B] 🇬🇧 英国 11'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
-  server: 128.254.186.82
+  server: 128.254.186.38
   skip-cert-verify: true
-  sni: 127.0.0.1%23%25f0%259f%2593%25b212%40oneclickvpnkeysss%3A%2F%2Fywvzlti1ni1ny206wljwz2fczud4devosvhndmhwa1pcs3o5r25xulmyzfljedlpk2eyaxdond0%4079.127.184.75%3A19999
+  sni: 127.0.0.1
   tls: false
   type: hysteria2
 - name: '[B] 🇬🇧 英国 12'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
-  server: 128.254.186.82
+  server: 128.254.186.38
   skip-cert-verify: true
-  sni: 128.254.186.82
+  sni: 128.254.186.38
   tls: false
   type: hysteria2
 - name: '[B] 🇬🇧 英国 13'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
-  server: 128.254.186.82
+  server: 128.254.186.80
   skip-cert-verify: true
-  sni: 'off'
+  sni: uk-tube-01.stre4m.net
   tls: false
   type: hysteria2
 - name: '[B] 🇬🇧 英国 14'
@@ -106,38 +105,27 @@ proxies:
   port: 13337
   server: 128.254.186.82
   skip-cert-verify: true
-  sni: uk-tube-01.stre4m.net
+  sni: 127.0.0.1
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  name: '[B] 🇬🇧 英国 15'
+- name: '[B] 🇬🇧 英国 15'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
-  server: uk-tube-01.stre4m.net
+  server: 128.254.186.82
   skip-cert-verify: true
-  sni: mother-earth.fyi
   tls: false
   type: hysteria2
 - name: '[B] 🇬🇧 英国 16'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
-  server: uk-tube-01.stre4m.net
+  server: 128.254.186.82
   skip-cert-verify: true
-  sni: mother-earth.fyi
-  tls: false
-  type: hysteria2
-- name: '[B] 🇬🇧 英国 17'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: uk-tube-01.stre4m.net
-  skip-cert-verify: true
-  sni: 'off'
+  sni: 127.0.0.1%23%25f0%259f%2593%25b212%40oneclickvpnkeysss%3A%2F%2Fywvzlti1ni1ny206wljwz2fczud4devosvhndmhwa1pcs3o5r25xulmyzfljedlpk2eyaxdond0%4079.127.184.75%3A19999
   tls: false
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[B] 🇬🇧 英国 18'
+  name: '[B] 🇬🇧 英国 17'
   network: tcp
   port: '1270'
   server: 149.7.16.228
@@ -147,7 +135,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇬🇧 英国 19'
+  name: '[B] 🇬🇧 英国 18'
   network: tcp
   port: '11371'
   server: 158.173.198.6
@@ -157,7 +145,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇬🇧 英国 20'
+  name: '[B] 🇬🇧 英国 19'
   network: tcp
   port: '1270'
   server: 158.173.134.208
@@ -167,7 +155,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇬🇧 英国 21'
+  name: '[B] 🇬🇧 英国 20'
   network: tcp
   port: '1270'
   server: 142.202.51.42
@@ -176,7 +164,7 @@ proxies:
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: '[D] 🇬🇧 英国 22'
+  name: '[D] 🇬🇧 英国 21'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.233.45

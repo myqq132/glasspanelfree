@@ -25,25 +25,11 @@ proxies:
   uuid: 1e13233d-cffb-4674-b691-31e27e9a50b4
   ws-opts:
     headers:
-      Host: None
-    path: /1e13233d-cffb-4674-b691-31e27e9a50b4-vm
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇯🇵 日本 15'
-  network: ws
-  port: '12356'
-  server: 168.110.21.56
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 1e13233d-cffb-4674-b691-31e27e9a50b4
-  ws-opts:
-    headers:
       Host: ''
     path: /1e13233d-cffb-4674-b691-31e27e9a50b4-vm
 - alterId: 0
   cipher: auto
-  name: '[B] 🇯🇵 日本 16'
+  name: '[B] 🇯🇵 日本 15'
   network: ws
   port: '8880'
   server: 161.33.20.255
@@ -54,6 +40,20 @@ proxies:
   ws-opts:
     headers:
       Host: ''
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇯🇵 日本 16'
+  network: ws
+  port: '8880'
+  server: 161.33.20.255
+  servername: 161.33.20.255
+  tls: false
+  type: vmess
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  ws-opts:
+    headers:
+      Host: 161.33.20.255
     path: e0856508-d693-450a-a099-455091dc4f25-vm
 - alterId: 0
   cipher: auto
@@ -61,20 +61,6 @@ proxies:
   network: ws
   port: '8880'
   server: 161.33.20.255
-  servername: 161.33.20.255
-  tls: false
-  type: vmess
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  ws-opts:
-    headers:
-      Host: 161.33.20.255
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇯🇵 日本 18'
-  network: ws
-  port: '8880'
-  server: 161.33.20.255
   servername: ''
   tls: false
   type: vmess
@@ -85,7 +71,7 @@ proxies:
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
 - alterId: 0
   cipher: auto
-  name: '[B] 🇯🇵 日本 19'
+  name: '[B] 🇯🇵 日本 18'
   network: ws
   port: '8880'
   server: 161.33.20.255
@@ -99,7 +85,7 @@ proxies:
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
 - alterId: 0
   cipher: auto
-  name: '[C] 🇯🇵 日本 26'
+  name: '[C] 🇯🇵 日本 25'
   network: tcp
   port: '1270'
   server: 163.8.44.8
@@ -108,7 +94,7 @@ proxies:
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: '[D] 🇯🇵 日本 27'
+  name: '[D] 🇯🇵 日本 26'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 79.176.255.9

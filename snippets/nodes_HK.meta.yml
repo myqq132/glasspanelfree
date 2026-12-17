@@ -22,34 +22,6 @@ proxies:
 - alterId: 0
   cipher: auto
   name: '[B] 🇭🇰 香港 03'
-  network: ws
-  port: '35043'
-  server: 156.245.232.239
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  ws-opts:
-    headers:
-      Host: ''
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇭🇰 香港 04'
-  network: ws
-  port: '35043'
-  server: 156.245.232.239
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  ws-opts:
-    headers:
-      Host: 156.245.232.239
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇭🇰 香港 05'
   network: tcp
   port: '11371'
   server: 151.247.44.6
@@ -59,7 +31,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇭🇰 香港 06'
+  name: '[B] 🇭🇰 香港 04'
   network: tcp
   port: '1270'
   server: 151.247.44.8
@@ -69,7 +41,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇭🇰 香港 07'
+  name: '[B] 🇭🇰 香港 05'
   network: tcp
   port: '1270'
   server: 151.247.44.17
@@ -79,21 +51,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇭🇰 香港 08'
-  network: ws
-  port: '35043'
-  server: 156.245.232.239
-  servername: www.pubgmobile.com
-  tls: false
-  type: vmess
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  ws-opts:
-    headers:
-      Host: www.pubgmobile.com
-    path: ''
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇭🇰 香港 09'
+  name: '[B] 🇭🇰 香港 06'
   network: tcp
   port: '11371'
   server: 87.229.48.6
@@ -103,7 +61,21 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[C] 🇭🇰 香港 10'
+  name: '[B] 🇭🇰 香港 07'
+  network: ws
+  port: '443'
+  server: roulette-strengthen-referral-hansen.trycloudflare.com
+  servername: roulette-strengthen-referral-hansen.trycloudflare.com
+  tls: true
+  type: vmess
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  ws-opts:
+    headers:
+      Host: roulette-strengthen-referral-hansen.trycloudflare.com
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+- alterId: 0
+  cipher: auto
+  name: '[C] 🇭🇰 香港 08'
   network: tcp
   port: '1270'
   server: 87.83.171.8
@@ -113,7 +85,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: '[C] 🇭🇰 香港 11'
+  name: '[C] 🇭🇰 香港 09'
   network: tcp
   port: 52014
   reality-opts:
