@@ -1,24 +1,7 @@
 proxies:
-- name: '[B] 🇩🇪 德国 01'
-  password: NS7FURzCx_K7nfa50vG69q3qEUjgj5jy
-  port: 3478
-  server: 143.246.139.172
-  sni: germanone.lahey.one
-  tls: false
-  type: hysteria2
 - alterId: 0
-  cipher: auto
-  name: '[B] 🇩🇪 德国 02'
-  network: tcp
-  port: '1270'
-  server: 193.108.119.87
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇩🇪 德国 03'
+  cipher: none
+  name: '[B] 🇩🇪 德国 01'
   network: tcp
   port: '1270'
   server: 138.199.55.230
@@ -28,7 +11,17 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇩🇪 德国 04'
+  name: '[B] 🇩🇪 德国 02'
+  network: raw
+  port: '1270'
+  server: 138.199.55.230
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇩🇪 德国 03'
   network: tcp
   port: '1270'
   server: 151.247.88.44
@@ -38,7 +31,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇩🇪 德国 05'
+  name: '[B] 🇩🇪 德国 04'
   network: tcp
   port: '1270'
   server: 151.247.88.8
@@ -48,7 +41,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[B] 🇩🇪 德国 06'
+  name: '[B] 🇩🇪 德国 05'
   network: tcp
   port: '11371'
   server: 151.247.88.87
@@ -56,39 +49,22 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇩🇪 德国 07'
-  network: tcp
-  port: '1270'
-  server: 45.159.13.8
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇩🇪 德国 08'
-  network: tcp
-  port: '1270'
-  server: 62.93.166.184
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: '[D] 🇩🇪 德国 09'
+  name: '[D] 🇩🇪 德国 06'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 158.173.140.209
+  server: 151.242.31.171
   type: ss
-- alterId: 0
-  cipher: auto
-  name: '[D] 🇩🇪 德国 10'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[D] 🇩🇪 德国 07'
   network: tcp
-  port: 1270
-  server: 79.127.141.119
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 64.204.147.124
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
