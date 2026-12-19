@@ -44,7 +44,7 @@ proxies:
   name: '[B] 🇨🇦 加拿大 05'
   network: tcp
   port: '11371'
-  server: 93.177.115.51
+  server: 93.177.115.6
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -54,7 +54,7 @@ proxies:
   name: '[B] 🇨🇦 加拿大 06'
   network: tcp
   port: '11371'
-  server: 93.177.115.78
+  server: 93.177.115.51
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -72,16 +72,34 @@ proxies:
 - alterId: 0
   cipher: auto
   name: '[B] 🇨🇦 加拿大 08'
-  network: tcp
-  port: '11371'
-  server: 93.177.115.96
-  servername: xmfhlpy.com
-  tls: true
+  network: ws
+  port: '7777'
+  server: 62.60.217.179
+  servername: ''
+  tls: false
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 27848739-7e62-4138-9fd3-938a63964b6b
+  ws-opts:
+    headers:
+      Host: 62.60.217.179
+    path: /Q61sS17DDeoyPIpT8hezRjnHxXeQobbfiuuolOY
 - alterId: 0
   cipher: auto
-  name: '[D] 🇨🇦 加拿大 09'
+  name: '[B] 🇨🇦 加拿大 09'
+  network: ws
+  port: '7777'
+  server: 62.60.217.179
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 27848739-7e62-4138-9fd3-938a63964b6b
+  ws-opts:
+    headers:
+      Host: ''
+    path: /Q61sS17DDeoyPIpT8hezRjnHxXeQobbfiuuolOY
+- alterId: 0
+  cipher: auto
+  name: '[D] 🇨🇦 加拿大 10'
   network: tcp
   port: '1270'
   server: 178.93.212.170
@@ -91,7 +109,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[D] 🇨🇦 加拿大 10'
+  name: '[D] 🇨🇦 加拿大 11'
   network: tcp
   port: '11371'
   server: 178.93.212.24
@@ -101,7 +119,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[D] 🇨🇦 加拿大 11'
+  name: '[D] 🇨🇦 加拿大 12'
   network: tcp
   port: '1270'
   server: 178.93.212.116
@@ -111,7 +129,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[D] 🇨🇦 加拿大 12'
+  name: '[D] 🇨🇦 加拿大 13'
   network: tcp
   port: '11371'
   server: 178.93.212.51
@@ -121,7 +139,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[D] 🇨🇦 加拿大 13'
+  name: '[D] 🇨🇦 加拿大 14'
   network: tcp
   port: '11371'
   server: 178.93.212.141
@@ -131,7 +149,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[D] 🇨🇦 加拿大 14'
+  name: '[D] 🇨🇦 加拿大 15'
   network: tcp
   port: '11371'
   server: 178.93.212.132
@@ -141,7 +159,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[D] 🇨🇦 加拿大 15'
+  name: '[D] 🇨🇦 加拿大 16'
   network: tcp
   port: '11371'
   server: 178.93.212.168
@@ -151,7 +169,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[D] 🇨🇦 加拿大 16'
+  name: '[D] 🇨🇦 加拿大 17'
   network: tcp
   port: '11371'
   server: 178.93.212.222
@@ -160,14 +178,14 @@ proxies:
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: '[D] 🇨🇦 加拿大 17'
+  name: '[D] 🇨🇦 加拿大 18'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.189
   type: ss
 - alterId: 0
   cipher: auto
-  name: '[D] 🇨🇦 加拿大 18'
+  name: '[D] 🇨🇦 加拿大 19'
   network: tcp
   port: '11371'
   server: 178.93.212.159
@@ -176,14 +194,14 @@ proxies:
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: '[D] 🇨🇦 加拿大 19'
+  name: '[D] 🇨🇦 加拿大 20'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.72
   type: ss
 - alterId: 0
   cipher: auto
-  name: '[D] 🇨🇦 加拿大 20'
+  name: '[D] 🇨🇦 加拿大 21'
   network: tcp
   port: 1270
   server: 178.93.212.134
