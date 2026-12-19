@@ -1,15 +1,7 @@
 proxies:
-- name: '[B] 🇸🇬 新加坡 01'
-  password: 137353e0-a209-49cd-a990-de409124deae
-  port: 3488
-  server: 40.119.237.233
-  skip-cert-verify: true
-  sni: admin.blob.core.windows.net
-  tls: false
-  type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 02'
+  name: '[B] 🇸🇬 新加坡 01'
   network: tcp
   port: '10086'
   server: 195.133.135.238
@@ -19,7 +11,7 @@ proxies:
   uuid: b831381d-6324-4d53-ad4f-8cda48b30811
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: '[C] 🇸🇬 新加坡 03'
+  name: '[C] 🇸🇬 新加坡 02'
   network: tcp
   port: 52014
   reality-opts:
@@ -30,7 +22,7 @@ proxies:
   tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: '[D] 🇸🇬 新加坡 04'
+- name: '[D] 🇸🇬 新加坡 03'
   network: tcp
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
