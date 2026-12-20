@@ -1,11 +1,8 @@
 proxies:
-- alpn:
-  - h3
-  fingerprint: firefox
-  name: '[B] 🇫🇷 法国 01'
+- name: '[B] 🇫🇷 法国 01'
   password: 432a6c28-d3f3-4738-9324-a94141ae01f4
   port: 443
-  server: 84.32.129.34
+  server: 84.32.53.169
   sni: hy-us-102-154.w-mebel.pro
   tls: false
   type: hysteria2
@@ -15,17 +12,14 @@ proxies:
   name: '[B] 🇫🇷 法国 02'
   password: 432a6c28-d3f3-4738-9324-a94141ae01f4
   port: 443
-  server: 84.32.129.92
+  server: 84.32.53.169
   sni: hy-us-102-154.w-mebel.pro
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  fingerprint: firefox
-  name: '[B] 🇫🇷 法国 03'
+- name: '[B] 🇫🇷 法国 03'
   password: 432a6c28-d3f3-4738-9324-a94141ae01f4
   port: 443
-  server: 84.32.53.166
+  server: 84.32.54.150
   sni: hy-us-102-154.w-mebel.pro
   tls: false
   type: hysteria2
@@ -35,18 +29,15 @@ proxies:
   name: '[B] 🇫🇷 法国 04'
   password: 432a6c28-d3f3-4738-9324-a94141ae01f4
   port: 443
-  server: 84.32.53.167
+  server: 84.32.54.150
   sni: hy-us-102-154.w-mebel.pro
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  fingerprint: firefox
-  name: '[B] 🇫🇷 法国 05'
+- name: '[B] 🇫🇷 法国 05'
   password: 432a6c28-d3f3-4738-9324-a94141ae01f4
   port: 443
-  server: 84.32.54.174
-  sni: hy-us-102-154.w-mebel.pro
+  server: 88.216.182.3
+  sni: hy-direct-de.w-mebel.pro
   tls: false
   type: hysteria2
 - alpn:
@@ -55,17 +46,24 @@ proxies:
   name: '[B] 🇫🇷 法国 06'
   password: 432a6c28-d3f3-4738-9324-a94141ae01f4
   port: 443
-  server: 84.32.61.195
-  sni: hy-us-102-154.w-mebel.pro
+  server: 88.216.182.3
+  sni: hy-direct-de.w-mebel.pro
+  tls: false
+  type: hysteria2
+- name: '[B] 🇫🇷 法国 07'
+  password: 432a6c28-d3f3-4738-9324-a94141ae01f4
+  port: 443
+  server: 88.216.70.91
+  sni: hy-direct-de.w-mebel.pro
   tls: false
   type: hysteria2
 - alpn:
   - h3
   fingerprint: firefox
-  name: '[B] 🇫🇷 法国 07'
+  name: '[B] 🇫🇷 法国 08'
   password: 432a6c28-d3f3-4738-9324-a94141ae01f4
   port: 443
-  server: 84.32.61.204
-  sni: hy-us-102-154.w-mebel.pro
+  server: 88.216.70.91
+  sni: hy-direct-de.w-mebel.pro
   tls: false
   type: hysteria2
