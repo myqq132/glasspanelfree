@@ -5,13 +5,23 @@ proxies:
   name: '[B] 🇸🇬 新加坡 01'
   password: 432a6c28-d3f3-4738-9324-a94141ae01f4
   port: 443
+  server: 84.32.23.100
+  sni: hy-direct-sg.w-mebel.pro
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  fingerprint: firefox
+  name: '[B] 🇸🇬 新加坡 02'
+  password: 432a6c28-d3f3-4738-9324-a94141ae01f4
+  port: 443
   server: 84.32.23.117
   sni: hy-direct-sg.w-mebel.pro
   tls: false
   type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 02'
+  name: '[B] 🇸🇬 新加坡 03'
   network: tcp
   port: '10086'
   server: 195.133.135.238
@@ -21,7 +31,7 @@ proxies:
   uuid: b831381d-6324-4d53-ad4f-8cda48b30811
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: '[C] 🇸🇬 新加坡 03'
+  name: '[C] 🇸🇬 新加坡 04'
   network: tcp
   port: 52014
   reality-opts:
@@ -32,9 +42,3 @@ proxies:
   tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- cipher: aes-256-gcm
-  name: '[D] 🇸🇬 新加坡 04'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.142.9
-  type: ss
