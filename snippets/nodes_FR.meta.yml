@@ -1,52 +1,21 @@
 proxies:
-- name: '[B] 🇫🇷 法国 01'
-  password: 432a6c28-d3f3-4738-9324-a94141ae01f4
-  port: 443
-  server: 84.32.54.150
-  sni: hy-us-102-154.w-mebel.pro
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  fingerprint: firefox
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇫🇷 法国 01'
+  network: tcp
+  port: '11371'
+  server: 185.176.204.15
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
   name: '[B] 🇫🇷 法国 02'
-  password: 432a6c28-d3f3-4738-9324-a94141ae01f4
-  port: 443
-  server: 84.32.54.150
-  sni: hy-us-102-154.w-mebel.pro
-  tls: false
-  type: hysteria2
-- name: '[B] 🇫🇷 法国 03'
-  password: 432a6c28-d3f3-4738-9324-a94141ae01f4
-  port: 443
-  server: 88.216.182.3
-  sni: hy-direct-de.w-mebel.pro
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  fingerprint: firefox
-  name: '[B] 🇫🇷 法国 04'
-  password: 432a6c28-d3f3-4738-9324-a94141ae01f4
-  port: 443
-  server: 88.216.182.3
-  sni: hy-direct-de.w-mebel.pro
-  tls: false
-  type: hysteria2
-- name: '[B] 🇫🇷 法国 05'
-  password: 432a6c28-d3f3-4738-9324-a94141ae01f4
-  port: 443
-  server: 88.216.70.91
-  sni: hy-direct-de.w-mebel.pro
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  fingerprint: firefox
-  name: '[B] 🇫🇷 法国 06'
-  password: 432a6c28-d3f3-4738-9324-a94141ae01f4
-  port: 443
-  server: 88.216.70.91
-  sni: hy-direct-de.w-mebel.pro
-  tls: false
-  type: hysteria2
+  network: tcp
+  port: '11371'
+  server: 185.176.204.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

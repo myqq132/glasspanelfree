@@ -1,27 +1,7 @@
 proxies:
-- alpn:
-  - h3
-  fingerprint: firefox
-  name: '[B] 🇸🇬 新加坡 01'
-  password: 432a6c28-d3f3-4738-9324-a94141ae01f4
-  port: 443
-  server: 84.32.23.100
-  sni: hy-direct-sg.w-mebel.pro
-  tls: false
-  type: hysteria2
-- alpn:
-  - h3
-  fingerprint: firefox
-  name: '[B] 🇸🇬 新加坡 02'
-  password: 432a6c28-d3f3-4738-9324-a94141ae01f4
-  port: 443
-  server: 84.32.23.117
-  sni: hy-direct-sg.w-mebel.pro
-  tls: false
-  type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '[B] 🇸🇬 新加坡 03'
+  name: '[B] 🇸🇬 新加坡 01'
   network: tcp
   port: '10086'
   server: 195.133.135.238
@@ -29,15 +9,91 @@ proxies:
   tls: false
   type: vmess
   uuid: b831381d-6324-4d53-ad4f-8cda48b30811
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇸🇬 新加坡 02'
+  network: tcp
+  port: '11371'
+  server: 212.60.154.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇸🇬 新加坡 03'
+  network: tcp
+  port: '1270'
+  server: 212.60.154.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇸🇬 新加坡 04'
+  network: tcp
+  port: '1270'
+  server: 155.117.141.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇸🇬 新加坡 05'
+  network: tcp
+  port: '11371'
+  server: 155.117.141.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇸🇬 新加坡 06'
+  network: tcp
+  port: '11371'
+  server: 155.117.215.15
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[C] 🇸🇬 新加坡 07'
+  network: tcp
+  port: '1270'
+  server: 158.173.142.208
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[C] 🇸🇬 新加坡 08'
+  network: tcp
+  port: '1270'
+  server: 151.247.107.35
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '[C] 🇸🇬 新加坡 09'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.142.209
+  type: ss
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: '[C] 🇸🇬 新加坡 04'
+  name: '[C] 🇸🇬 新加坡 10'
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 178.83.114.88
+  server: 178.83.114.43
   servername: cloudflare.com
   tls: false
   type: vless
