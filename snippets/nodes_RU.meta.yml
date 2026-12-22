@@ -1,1 +1,11 @@
-proxies: []
+proxies:
+- alpn:
+  - h3
+  fingerprint: firefox
+  name: '[B] 🇷🇺 俄罗斯 01'
+  password: f6808c61-2b23-4285-aec6-9bb2f74dc6dd
+  port: 443
+  server: 92.42.102.225
+  sni: fn.acekai.ru
+  tls: false
+  type: hysteria2
