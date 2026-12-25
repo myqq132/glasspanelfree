@@ -1,7 +1,35 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: '[D] 🇩🇪 德国 01'
+  name: '[B] 🇩🇪 德国 01'
+  network: ws
+  port: '2082'
+  server: 46.38.147.175
+  servername: liteping2.iblueweb.casa
+  tls: true
+  type: vmess
+  uuid: bdfee175-0644-47d0-ac5a-1b10a42629d2
+  ws-opts:
+    headers:
+      Host: ''
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇩🇪 德国 02'
+  network: ws
+  port: '2082'
+  server: liteping2.iblueweb.casa
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: bdfee175-0644-47d0-ac5a-1b10a42629d2
+  ws-opts:
+    headers:
+      Host: ''
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '[D] 🇩🇪 德国 03'
   network: tcp
   port: 1270
   server: 64.204.147.53
@@ -11,7 +39,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[D] 🇩🇪 德国 02'
+  name: '[D] 🇩🇪 德国 04'
   network: tcp
   port: 11371
   server: 64.204.147.69
@@ -21,7 +49,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[D] 🇩🇪 德国 03'
+  name: '[D] 🇩🇪 德国 05'
   network: tcp
   port: 1270
   server: 64.204.147.89
@@ -31,7 +59,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[D] 🇩🇪 德国 04'
+  name: '[D] 🇩🇪 德国 06'
   network: tcp
   port: 1270
   server: 64.204.147.161
