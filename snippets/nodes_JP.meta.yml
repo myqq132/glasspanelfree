@@ -1,7 +1,17 @@
 proxies:
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇯🇵 日本 01'
+  network: tcp
+  port: '443'
+  server: 116.206.92.180
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
 - client-fingerprint: chrome
   flow: ''
-  name: '[C] 🇯🇵 日本 01'
+  name: '[C] 🇯🇵 日本 02'
   network: ws
   port: 443
   reality-opts:
@@ -18,7 +28,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[C] 🇯🇵 日本 02'
+  name: '[C] 🇯🇵 日本 03'
   network: ws
   port: 443
   reality-opts:
@@ -35,7 +45,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[C] 🇯🇵 日本 03'
+  name: '[C] 🇯🇵 日本 04'
   network: ws
   port: 443
   reality-opts:
@@ -52,7 +62,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[C] 🇯🇵 日本 04'
+  name: '[C] 🇯🇵 日本 05'
   network: ws
   port: 443
   reality-opts:
@@ -69,7 +79,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[C] 🇯🇵 日本 05'
+  name: '[C] 🇯🇵 日本 06'
   network: ws
   port: 443
   reality-opts:
@@ -86,7 +96,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[C] 🇯🇵 日本 06'
+  name: '[C] 🇯🇵 日本 07'
   network: ws
   port: 443
   reality-opts:
@@ -101,3 +111,26 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[C] 🇯🇵 日本 08'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
+    short-id: '!!str 6fe1b8edbe2e29e7'
+  server: 172.81.96.29
+  servername: www.17173.com
+  tls: false
+  type: vless
+  uuid: bea9bffa-cac4-495a-9e69-ac29a4271b45
+- alterId: 0
+  cipher: auto
+  name: '[D] 🇯🇵 日本 09'
+  network: tcp
+  port: 4443
+  server: 57.131.151.126
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 34542a7b-a4a1-424b-a201-f1a442ebb903

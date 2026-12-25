@@ -1,14 +1,41 @@
 proxies:
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
+- alterId: 0
+  cipher: auto
   name: '[D] 🇩🇪 德国 01'
   network: tcp
-  port: 443
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: '!!str eb3f70d5c2adb308'
-  server: 170.62.194.101
-  servername: anytype.io
-  tls: false
-  type: vless
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  port: 1270
+  server: 64.204.147.53
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[D] 🇩🇪 德国 02'
+  network: tcp
+  port: 11371
+  server: 64.204.147.69
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[D] 🇩🇪 德国 03'
+  network: tcp
+  port: 1270
+  server: 64.204.147.89
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[D] 🇩🇪 德国 04'
+  network: tcp
+  port: 1270
+  server: 64.204.147.161
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

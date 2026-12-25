@@ -12,3 +12,32 @@ proxies:
   tls: false
   type: vless
   uuid: 10bdeec5-e1b6-4a31-9e03-2061b8268317
+- alterId: 0
+  cipher: auto
+  name: '[C] 🇸🇬 新加坡 02'
+  network: tcp
+  port: '11371'
+  server: 91.124.168.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '[C] 🇸🇬 新加坡 03'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 91.124.168.9
+  type: ss
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '[C] 🇸🇬 新加坡 04'
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 91.124.168.7
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
