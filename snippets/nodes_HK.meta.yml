@@ -3,8 +3,8 @@ proxies:
   cipher: auto
   name: '[B] 🇭🇰 香港 01'
   network: tcp
-  port: '11371'
-  server: 87.229.48.15
+  port: '1270'
+  server: 87.229.48.17
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -12,23 +12,40 @@ proxies:
 - alterId: 0
   cipher: auto
   name: '[B] 🇭🇰 香港 02'
-  network: tcp
-  port: '1270'
-  server: 87.229.48.17
-  servername: xmfhlpy.com
+  network: ws
+  port: '443'
+  server: songs-assume-slide-explain.trycloudflare.com
+  servername: songs-assume-slide-explain.trycloudflare.com
   tls: true
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  ws-opts:
+    headers:
+      Host: songs-assume-slide-explain.trycloudflare.com
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '[C] 🇭🇰 香港 03'
   network: tcp
   port: 443
   reality-opts:
+    public-key: nN-dapb9wZH7U5qxQ4PyJUnftMJO1KQK6pUqA_1feHE
+    short-id: '!!str fac2b6838ebd77f9'
+  server: 181.215.18.22
+  servername: www.ubuntu.com
+  tls: false
+  type: vless
+  uuid: b0f584cf-d5a1-41db-92a5-aa5b22b24bed
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[C] 🇭🇰 香港 04'
+  network: tcp
+  port: 443
+  reality-opts:
     public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
     short-id: '!!str c6b71ca78e0b8edf'
-  server: 191.223.39.79
+  server: 191.223.39.187
   servername: www.17173.com
   tls: false
   type: vless
-  uuid: a406f62a-d043-4660-8ea2-4501462e8032
+  uuid: fe5388d5-f4b3-4e61-a9fc-d30dcde1eff6
