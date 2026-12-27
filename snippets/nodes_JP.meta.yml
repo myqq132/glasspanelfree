@@ -1,14 +1,7 @@
 proxies:
-- name: '[B] 🇯🇵 日本 01'
-  password: 3b798d23-09bc-4f07-8029-9aa7aca6adf7
-  port: 40448
-  server: 45.88.176.116
-  sni: nl.originpull.com
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   flow: ''
-  name: '[C] 🇯🇵 日本 02'
+  name: '[C] 🇯🇵 日本 01'
   network: ws
   port: 443
   reality-opts:
@@ -25,7 +18,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[C] 🇯🇵 日本 03'
+  name: '[C] 🇯🇵 日本 02'
   network: ws
   port: 443
   reality-opts:
@@ -42,7 +35,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[C] 🇯🇵 日本 04'
+  name: '[C] 🇯🇵 日本 03'
   network: ws
   port: 443
   reality-opts:
@@ -59,7 +52,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: '[C] 🇯🇵 日本 05'
+  name: '[C] 🇯🇵 日本 04'
   network: ws
   port: 443
   reality-opts:
@@ -76,7 +69,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[C] 🇯🇵 日本 06'
+  name: '[C] 🇯🇵 日本 05'
   network: tcp
   port: 443
   reality-opts:
@@ -89,7 +82,7 @@ proxies:
   uuid: 339189b1-fb91-471d-b868-04e26d5e6906
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[C] 🇯🇵 日本 07'
+  name: '[C] 🇯🇵 日本 06'
   network: tcp
   port: 443
   reality-opts:
@@ -102,7 +95,7 @@ proxies:
   uuid: c053afcc-58b1-42d2-98cd-9709a96fddb6
 - alterId: 0
   cipher: auto
-  name: '[D] 🇯🇵 日本 08'
+  name: '[D] 🇯🇵 日本 07'
   network: tcp
   port: 1270
   server: 151.242.20.26
