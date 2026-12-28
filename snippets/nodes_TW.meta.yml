@@ -1,11 +1,18 @@
 proxies:
-- name: '[C] 🇨🇳 台湾 01'
-  network: tcp
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: zhilegelian444.bpca2026.top
-  sni: zhilegelian444.bpca2026.top
-  type: trojan
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇨🇳 台湾 01'
+  network: ws
+  port: '2095'
+  server: 35.206.206.6
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: e84e6f52-e85e-4fca-9b61-452d301e5113
+  ws-opts:
+    headers:
+      Host: www.bing.com
+    path: /e84e6f52-e85e-4fca-9b61-452d301e5113-vm
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '[C] 🇨🇳 台湾 02'
@@ -27,8 +34,8 @@ proxies:
   reality-opts:
     public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
     short-id: '!!str 664f6c2dcbea3b3d'
-  server: 104.192.82.94
-  servername: www.17173.com
+  server: 104.192.82.65
+  servername: www.apple.com
   tls: false
   type: vless
-  uuid: 8313ab67-115b-4256-8fd4-211af22466e0
+  uuid: 77825f08-71aa-4ddc-9890-526d3d26ce60
