@@ -1,11 +1,18 @@
 proxies:
-- name: '[B] 🇯🇵 日本 01'
-  password: 3b798d23-09bc-4f07-8029-9aa7aca6adf7
-  port: 40448
-  server: 45.88.176.116
-  sni: nl.originpull.com
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇯🇵 日本 01'
+  network: ws
+  port: '80'
+  server: 8.211.163.140
+  servername: ''
   tls: false
-  type: hysteria2
+  type: vmess
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  ws-opts:
+    headers:
+      Host: realname.chinatelecomhk.com
+    path: /spn.html
 - client-fingerprint: chrome
   flow: ''
   name: '[C] 🇯🇵 日本 02'
@@ -87,13 +94,16 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- alterId: 0
-  cipher: auto
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
   name: '[D] 🇯🇵 日本 07'
   network: tcp
-  port: '1270'
-  server: 64.204.147.53
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  port: 9443
+  reality-opts:
+    public-key: t5LMUYAWTDKeQeWdxgmxJ5HxxxsYCLdo5SrnUay-OTo
+    short-id: '!!str 4de271fe8843f745'
+  server: 45.194.66.117
+  servername: sirnichki.online
+  tls: false
+  type: vless
+  uuid: 16390237-db45-4698-989e-51c12d9327ad
