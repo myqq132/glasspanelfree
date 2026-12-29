@@ -1,17 +1,7 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇩🇪 德国 01'
-  network: tcp
-  port: '5050'
-  server: 62.60.146.83
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 2e561f85-b0bf-4a31-8988-86fabfef13f5
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[C] 🇩🇪 德国 02'
+  name: '[C] 🇩🇪 德国 01'
   network: tcp
   port: 443
   reality-opts:
@@ -22,15 +12,19 @@ proxies:
   tls: false
   type: vless
   uuid: 47ac34ba-cbf3-42c0-8c36-8d43bab5df6a
-- cipher: aes-256-gcm
-  name: '[C] 🇩🇪 德国 03'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.145
-  type: ss
+- flow: xtls-rprx-vision
+  name: '[C] 🇩🇪 德国 02'
+  network: tcp
+  port: 34038
+  server: prem-n1.go-cdn.dev
+  servername: prem.pythoncdn.com
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0633
 - alterId: 0
   cipher: auto
-  name: '[D] 🇩🇪 德国 04'
+  name: '[D] 🇩🇪 德国 03'
   network: tcp
   port: 1270
   server: 64.204.147.98
@@ -40,7 +34,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[D] 🇩🇪 德国 05'
+  name: '[D] 🇩🇪 德国 04'
   network: tcp
   port: 1270
   server: 151.242.31.125
@@ -50,7 +44,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[D] 🇩🇪 德国 06'
+  name: '[D] 🇩🇪 德国 05'
   network: tcp
   port: 1270
   server: 64.204.147.80

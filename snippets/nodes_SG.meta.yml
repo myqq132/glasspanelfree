@@ -15,16 +15,38 @@ proxies:
   sni: www.bing.com
   tls: false
   type: hysteria2
+- flow: xtls-rprx-vision
+  name: '[C] 🇸🇬 新加坡 03'
+  network: tcp
+  port: 34038
+  server: prem-n1.go-cdn.dev
+  servername: prem.pythoncdn.com
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0082
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[C] 🇸🇬 新加坡 03'
+  name: '[C] 🇸🇬 新加坡 04'
   network: tcp
   port: 443
   reality-opts:
     public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
     short-id: '!!str d775f62d2182fd20'
-  server: 107.149.188.183
+  server: 107.149.188.208
   servername: www.17173.com
   tls: false
   type: vless
-  uuid: b1524e4c-fe0a-4e76-a07a-bfd8f76b839e
+  uuid: ecf94f91-d273-44d6-aa61-b57b67668141
+- flow: ''
+  name: '[C] 🇸🇬 新加坡 05'
+  network: ws
+  port: 20499
+  server: 129.150.32.12
+  tls: false
+  type: vless
+  uuid: 6e1af121-e1a6-4970-8c03-541c89b02d95
+  ws-opts:
+    headers:
+      Host: 129.150.32.12
+    path: '%2F'
