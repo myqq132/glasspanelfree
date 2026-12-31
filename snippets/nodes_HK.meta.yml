@@ -1,10 +1,18 @@
 proxies:
-- cipher: chacha20-ietf-poly1305
-  name: '[C] 🇭🇰 香港 01'
-  password: '!!str 428873705822'
-  port: 30341
-  server: 34.150.88.71
-  type: ss
+- alterId: 0
+  cipher: auto
+  name: '[B] 🇭🇰 香港 01'
+  network: ws
+  port: '443'
+  server: copies-prevent-corporate-matt.trycloudflare.com
+  servername: copies-prevent-corporate-matt.trycloudflare.com
+  tls: true
+  type: vmess
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  ws-opts:
+    headers:
+      Host: copies-prevent-corporate-matt.trycloudflare.com
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '[C] 🇭🇰 香港 02'
@@ -17,4 +25,19 @@ proxies:
   servername: www.17173.com
   tls: false
   type: vless
-  uuid: 940fe5ca-aabe-476b-8670-1eb50ceb325e
+  uuid: f64f5c6c-33bc-4009-b6de-981407bc2289
+- client-fingerprint: firefox
+  flow: ''
+  name: '[C] 🇭🇰 香港 03'
+  network: ws
+  port: 443
+  server: 104.17.182.135
+  servername: firefly04.pages.dev
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 3ff2178b-ac5f-481c-b579-4552afc79399
+  ws-opts:
+    headers:
+      Host: firefly04.pages.dev
+    path: '%2FFireflyIsTrue'
