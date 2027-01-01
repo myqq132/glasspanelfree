@@ -101,24 +101,16 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- client-fingerprint: firefox
-  flow: ''
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
   name: '[C] 🇯🇵 日本 07'
-  network: ws
-  port: 15039
-  server: 152.69.201.51
-  servername: firefly-free-nodes.pages.dev
-  skip-cert-verify: true
-  tls: true
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
+    short-id: '!!str 6fe1b8edbe2e29e7'
+  server: 172.81.96.16
+  servername: www.17173.com
+  tls: false
   type: vless
-  uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
-  ws-opts:
-    headers:
-      Host: firefly-free-nodes.pages.dev
-    path: '%2F'
-- cipher: aes-256-gcm
-  name: '[D] 🇯🇵 日本 08'
-  password: '!!str 123456'
-  port: 5555
-  server: 8.216.7.48
-  type: ss
+  uuid: 6130c65b-4c30-4837-986e-bcbafed14344

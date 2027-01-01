@@ -14,18 +14,16 @@ proxies:
     headers:
       Host: firefly-free-nodes.pages.dev
     path: '%2F'
-- client-fingerprint: firefox
-  flow: ''
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
   name: '[C] 🇰🇷 韩国 02'
-  network: ws
-  port: 58337
-  server: 152.67.211.114
-  servername: firefly-free-nodes-91k.pages.dev
-  skip-cert-verify: true
-  tls: true
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
+    short-id: '!!str bd4d01addd9e9d51'
+  server: 107.149.126.51
+  servername: www.17173.com
+  tls: false
   type: vless
-  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
-  ws-opts:
-    headers:
-      Host: firefly-free-nodes-91k.pages.dev
-    path: '%2F'
+  uuid: 52d0b94b-dc57-4344-9376-4d7c74dde267
