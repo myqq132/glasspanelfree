@@ -1,1 +1,22 @@
-proxies: []
+proxies:
+- client-fingerprint: chrome
+  flow: ''
+  name: '[C] 🇬🇧 英国 01'
+  network: ws
+  port: 7443
+  server: 201.24.113.15
+  servername: rockdash113.argonaft2.online
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
+  ws-opts:
+    headers:
+      Host: rockdash113.argonaft2.online
+    path: '%2Fapi'
+- cipher: aes-256-gcm
+  name: '[D] 🇬🇧 英国 02'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.190.83
+  type: ss

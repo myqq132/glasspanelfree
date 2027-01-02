@@ -1,18 +1,12 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇯🇵 日本 01'
-  network: ws
-  port: '26965'
-  server: 129.225.236.29
-  servername: ''
+- name: '[B] 🇯🇵 日本 01'
+  password: Gp_3f5799b6cc30da706bc4d9e4
+  port: 8444
+  server: 80.47.65.180
+  skip-cert-verify: true
+  sni: www.bing.com
   tls: false
-  type: vmess
-  uuid: 8a2fb1ed-0a9f-4de4-b16e-41c6014db025
-  ws-opts:
-    headers:
-      Host: www.bing.com
-    path: /8a2fb1ed-0a9f-4de4-b16e-41c6014db025-vm
+  type: hysteria2
 - client-fingerprint: chrome
   flow: ''
   name: '[C] 🇯🇵 日本 02'
@@ -115,16 +109,17 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[C] 🇯🇵 日本 08'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
-    short-id: '!!str 6fe1b8edbe2e29e7'
-  server: 172.81.96.16
-  servername: www.17173.com
-  tls: false
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: '[D] 🇯🇵 日本 08'
+  network: xhttp
+  port: 8443
+  server: 132.243.65.220
+  servername: ee3.relayhub.icu
+  tls: true
   type: vless
-  uuid: 6130c65b-4c30-4837-986e-bcbafed14344
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  ws-opts:
+    path: '%2Fconnect'
