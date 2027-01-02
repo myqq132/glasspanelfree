@@ -1,14 +1,11 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: '[B] 🇩🇪 德国 01'
-  network: tcp
-  port: '8080'
-  server: 94.184.39.180
-  servername: ''
+- name: '[B] 🇩🇪 德国 01'
+  password: 2dee9739-8ed3-46ad-a297-8caee626e629
+  port: 8443
+  server: 95.85.241.221
+  sni: va.stream-room.com
   tls: false
-  type: vmess
-  uuid: d60bc6a6-83f8-4ca2-921d-25c03150f34a
+  type: hysteria2
 - alpn:
   - http/1.1
   client-fingerprint: firefox
